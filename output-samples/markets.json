@@ -1,0 +1,81 @@
+{
+  "markets": [
+    {
+      "id": "uk",
+      "store": "COM",
+      "country": "GB",
+      "currency": "GBP",
+      "language": "en-GB"
+    },
+    {
+      "id": "us",
+      "store": "US",
+      "country": "US",
+      "currency": "USD",
+      "language": "en-US"
+    },
+    {
+      "id": "au",
+      "store": "AU",
+      "country": "AU",
+      "currency": "AUD",
+      "language": "en-AU"
+    },
+    {
+      "id": "de",
+      "store": "DE",
+      "country": "DE",
+      "currency": "EUR",
+      "language": "de-DE"
+    },
+    {
+      "id": "fr",
+      "store": "FR",
+      "country": "FR",
+      "currency": "EUR",
+      "language": "fr-FR"
+    },
+    {
+      "id": "it",
+      "store": "IT",
+      "country": "IT",
+      "currency": "EUR",
+      "language": "it-IT"
+    },
+    {
+      "id": "es",
+      "store": "ES",
+      "country": "ES",
+      "currency": "EUR",
+      "language": "es-ES"
+    },
+    {
+      "id": "nl",
+      "store": "NL",
+      "country": "NL",
+      "currency": "EUR",
+      "language": "nl-NL"
+    },
+    {
+      "id": "se",
+      "store": "SE",
+      "country": "SE",
+      "currency": "SEK",
+      "language": "sv-SE"
+    },
+    {
+      "id": "dk",
+      "store": "DK",
+      "country": "DK",
+      "currency": "DKK",
+      "language": "da-DK"
+    },
+    {
+      "id": "pl",
+      "store": "PL",
+      "country": "PL",
+      "currency": "PLN",
+      "language": "pl-PL"
+    }
+  ]
+}

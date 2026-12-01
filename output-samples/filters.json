@@ -1,0 +1,702 @@
+{
+  "market": "uk",
+  "total_results": 658,
+  "facets": [
+    {
+      "id": "range",
+      "name": "Sale/New Season",
+      "facetValues": [
+        {
+          "count": 390,
+          "id": "new_season",
+          "name": "New Season",
+          "isSelected": false
+        },
+        {
+          "count": 268,
+          "id": "sale",
+          "name": "Sale",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "freshness_band",
+      "name": "New in date",
+      "facetValues": [
+        {
+          "count": 1,
+          "id": "1",
+          "name": "Today",
+          "isSelected": false
+        },
+        {
+          "count": 34,
+          "id": "3",
+          "name": "Last 7 Days",
+          "isSelected": false
+        },
+        {
+          "count": 39,
+          "id": "4",
+          "name": "Last 14 Days",
+          "isSelected": false
+        },
+        {
+          "count": 66,
+          "id": "5",
+          "name": "Last 28 Days",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "floor",
+      "name": "Gender",
+      "facetValues": [
+        {
+          "count": 302,
+          "id": "1001",
+          "name": "Men",
+          "isSelected": false
+        },
+        {
+          "count": 371,
+          "id": "1000",
+          "name": "Women",
+          "isSelected": false
+        },
+        {
+          "count": 15,
+          "id": "2001",
+          "name": "Unisex",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "attribute_10992",
+      "name": "Category",
+      "facetValues": [
+        {
+          "count": 654,
+          "id": "61388",
+          "name": "Footwear",
+          "isSelected": false
+        },
+        {
+          "count": 4,
+          "id": "61386",
+          "name": "Underwear & Nightwear",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "attribute_1047",
+      "name": "Product Type",
+      "facetValues": [
+        {
+          "count": 651,
+          "id": "8606",
+          "name": "Trainers",
+          "isSelected": false
+        },
+        {
+          "count": 4,
+          "id": "8366",
+          "name": "Socks",
+          "isSelected": false
+        },
+        {
+          "count": 2,
+          "id": "10774",
+          "name": "Sliders",
+          "isSelected": false
+        },
+        {
+          "count": 1,
+          "id": "17943",
+          "name": "Clogs",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "attribute_1046",
+      "name": "Style",
+      "facetValues": [
+        {
+          "count": 63,
+          "id": "8317",
+          "name": "Chunky",
+          "isSelected": false
+        },
+        {
+          "count": 51,
+          "id": "8616",
+          "name": "Plimsoll",
+          "isSelected": false
+        },
+        {
+          "count": 16,
+          "id": "61468",
+          "name": "Other",
+          "isSelected": false
+        },
+        {
+          "count": 4,
+          "id": "10793",
+          "name": "Trainer Socks",
+          "isSelected": false
+        },
+        {
+          "count": 3,
+          "id": "8630",
+          "name": "Hi Top",
+          "isSelected": false
+        },
+        {
+          "count": 1,
+          "id": "8631",
+          "name": "Chukka",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "attribute_10159",
+      "name": "Trainer Style",
+      "facetValues": [
+        {
+          "count": 338,
+          "id": "11036",
+          "name": "Nike Other",
+          "isSelected": false
+        },
+        {
+          "count": 59,
+          "id": "9216",
+          "name": "Nike Air Force 1",
+          "isSelected": false
+        },
+        {
+          "count": 51,
+          "id": "63031",
+          "name": "Nike P-6000",
+          "isSelected": false
+        },
+        {
+          "count": 36,
+          "id": "7602",
+          "name": "Nike Air Max",
+          "isSelected": false
+        },
+        {
+          "count": 33,
+          "id": "63029",
+          "name": "Nike Dunk",
+          "isSelected": false
+        },
+        {
+          "count": 25,
+          "id": "75020",
+          "name": "Nike Zoom Vomero 5",
+          "isSelected": false
+        },
+        {
+          "count": 22,
+          "id": "75026",
+          "name": "Nike Vomero 18",
+          "isSelected": false
+        },
+        {
+          "count": 18,
+          "id": "7606",
+          "name": "Other Trainer Styles",
+          "isSelected": false
+        },
+        {
+          "count": 16,
+          "id": "11039",
+          "name": "Nike Air Max 90",
+          "isSelected": false
+        },
+        {
+          "count": 10,
+          "id": "7596",
+          "name": "Nike Cortez",
+          "isSelected": false
+        },
+        {
+          "count": 9,
+          "id": "75017",
+          "name": "Nike Free Metcon",
+          "isSelected": false
+        },
+        {
+          "count": 7,
+          "id": "63028",
+          "name": "Jordan 1",
+          "isSelected": false
+        },
+        {
+          "count": 6,
+          "id": "75022",
+          "name": "Nike Shox Z",
+          "isSelected": false
+        },
+        {
+          "count": 5,
+          "id": "75014",
+          "name": "Nike Shox TL",
+          "isSelected": false
+        },
+        {
+          "count": 4,
+          "id": "75012",
+          "name": "Nike Journey Run",
+          "isSelected": false
+        },
+        {
+          "count": 3,
+          "id": "75015",
+          "name": "Nike LD-1000",
+          "isSelected": false
+        },
+        {
+          "count": 2,
+          "id": "63030",
+          "name": "Nike Shox",
+          "isSelected": false
+        },
+        {
+          "count": 2,
+          "id": "75025",
+          "name": "Nike Air Max Muse",
+          "isSelected": false
+        },
+        {
+          "count": 1,
+          "id": "11008",
+          "name": "Nike Blazer",
+          "isSelected": false
+        },
+        {
+          "count": 1,
+          "id": "11018",
+          "name": "Nike Air Max 95",
+          "isSelected": false
+        },
+        {
+          "count": 1,
+          "id": "11314",
+          "name": "Nike React",
+          "isSelected": false
+        },
+        {
+          "count": 1,
+          "id": "75021",
+          "name": "Nike Air Max DN8",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "brand",
+      "name": "Brand",
+      "facetValues": [
+        {
+          "count": 1,
+          "id": "2943",
+          "name": "Fred Perry",
+          "isSelected": false
+        },
+        {
+          "count": 28,
+          "id": "14269",
+          "name": "Jordan",
+          "isSelected": false
+        },
+        {
+          "count": 388,
+          "id": "2986",
+          "name": "Nike",
+          "isSelected": false
+        },
+        {
+          "count": 188,
+          "id": "15176",
+          "name": "Nike Running",
+          "isSelected": false
+        },
+        {
+          "count": 53,
+          "id": "15177",
+          "name": "Nike Training",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "base_colour",
+      "name": "Colour",
+      "facetValues": [
+        {
+          "count": 178,
+          "id": "5",
+          "name": "White",
+          "isSelected": false
+        },
+        {
+          "count": 141,
+          "id": "4",
+          "name": "Black",
+          "isSelected": false
+        },
+        {
+          "count": 99,
+          "id": "16",
+          "name": "Grey",
+          "isSelected": false
+        },
+        {
+          "count": 58,
+          "id": "10",
+          "name": "Brown",
+          "isSelected": false
+        },
+        {
+          "count": 50,
+          "id": "9",
+          "name": "Pink",
+          "isSelected": false
+        },
+        {
+          "count": 37,
+          "id": "2",
+          "name": "Green",
+          "isSelected": false
+        },
+        {
+          "count": 21,
+          "id": "1",
+          "name": "Red",
+          "isSelected": false
+        },
+        {
+          "count": 19,
+          "id": "3",
+          "name": "Blue",
+          "isSelected": false
+        },
+        {
+          "count": 15,
+          "id": "12",
+          "name": "Silver",
+          "isSelected": false
+        },
+        {
+          "count": 14,
+          "id": "37",
+          "name": "Neutral",
+          "isSelected": false
+        },
+        {
+          "count": 8,
+          "id": "7",
+          "name": "Orange",
+          "isSelected": false
+        },
+        {
+          "count": 6,
+          "id": "8",
+          "name": "Purple",
+          "isSelected": false
+        },
+        {
+          "count": 5,
+          "id": "33",
+          "name": "Navy",
+          "isSelected": false
+        },
+        {
+          "count": 3,
+          "id": "6",
+          "name": "Yellow",
+          "isSelected": false
+        },
+        {
+          "count": 2,
+          "id": "11",
+          "name": "Gold",
+          "isSelected": false
+        },
+        {
+          "count": 2,
+          "id": "17",
+          "name": "Multi",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "size",
+      "name": "Size",
+      "facetValues": [
+        {
+          "count": 3,
+          "id": "278",
+          "name": "S",
+          "isSelected": false
+        },
+        {
+          "count": 1,
+          "id": "276",
+          "name": "L",
+          "isSelected": false
+        },
+        {
+          "count": 2,
+          "id": "318",
+          "name": "XL",
+          "isSelected": false
+        },
+        {
+          "count": 56,
+          "id": "6396",
+          "name": "UK 2.5",
+          "isSelected": false
+        },
+        {
+          "count": 188,
+          "id": "3255",
+          "name": "UK 3",
+          "isSelected": false
+        },
+        {
+          "count": 235,
+          "id": "6397",
+          "name": "UK 3.5",
+          "isSelected": false
+        },
+        {
+          "count": 210,
+          "id": "115",
+          "name": "UK 4",
+          "isSelected": false
+        },
+        {
+          "count": 227,
+          "id": "5956",
+          "name": "UK 4.5",
+          "isSelected": false
+        },
+        {
+          "count": 187,
+          "id": "3256",
+          "name": "UK 5",
+          "isSelected": false
+        },
+        {
+          "count": 343,
+          "id": "5957",
+          "name": "UK 5.5",
+          "isSelected": false
+        },
+        {
+          "count": 395,
+          "id": "116",
+          "name": "UK 6",
+          "isSelected": false
+        },
+        {
+          "count": 358,
+          "id": "6398",
+          "name": "UK 6.5",
+          "isSelected": false
+        },
+        {
+          "count": 308,
+          "id": "3257",
+          "name": "UK 7",
+          "isSelected": false
+        },
+        {
+          "count": 334,
+          "id": "5340",
+          "name": "UK 7.5",
+          "isSelected": false
+        },
+        {
+          "count": 319,
+          "id": "117",
+          "name": "UK 8",
+          "isSelected": false
+        },
+        {
+          "count": 327,
+          "id": "5341",
+          "name": "UK 8.5",
+          "isSelected": false
+        },
+        {
+          "count": 330,
+          "id": "3258",
+          "name": "UK 9",
+          "isSelected": false
+        },
+        {
+          "count": 215,
+          "id": "5342",
+          "name": "UK 9.5",
+          "isSelected": false
+        },
+        {
+          "count": 138,
+          "id": "110",
+          "name": "UK 10",
+          "isSelected": false
+        },
+        {
+          "count": 127,
+          "id": "5338",
+          "name": "UK 10.5",
+          "isSelected": false
+        },
+        {
+          "count": 139,
+          "id": "3254",
+          "name": "UK 11",
+          "isSelected": false
+        },
+        {
+          "count": 146,
+          "id": "6978",
+          "name": "UK 11.5",
+          "isSelected": false
+        },
+        {
+          "count": 143,
+          "id": "111",
+          "name": "UK 12",
+          "isSelected": false
+        },
+        {
+          "count": 131,
+          "id": "5339",
+          "name": "UK 13",
+          "isSelected": false
+        },
+        {
+          "count": 43,
+          "id": "112",
+          "name": "UK 14",
+          "isSelected": false
+        },
+        {
+          "count": 6,
+          "id": "120081",
+          "name": "UK 6 (EU 40)",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "discount_band",
+      "name": "Discount %",
+      "facetValues": [
+        {
+          "count": 20,
+          "id": "6",
+          "name": "60% or more",
+          "isSelected": false
+        },
+        {
+          "count": 37,
+          "id": "5",
+          "name": "50% - 60%",
+          "isSelected": false
+        },
+        {
+          "count": 50,
+          "id": "4",
+          "name": "40% - 50%",
+          "isSelected": false
+        },
+        {
+          "count": 37,
+          "id": "3",
+          "name": "30% - 40%",
+          "isSelected": false
+        },
+        {
+          "count": 52,
+          "id": "2",
+          "name": "20% - 30%",
+          "isSelected": false
+        },
+        {
+          "count": 72,
+          "id": "1",
+          "name": "Up to 20%",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "currentprice",
+      "name": "Price Range",
+      "facetValues": [
+        {
+          "count": 1,
+          "id": "7.99",
+          "name": "7.99",
+          "isSelected": false
+        },
+        {
+          "count": 1,
+          "id": "199.99",
+          "name": "199.99",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Price-Slider",
+      "facetType": "Range",
+      "hasSelectedValues": false
+    }
+  ]
+}

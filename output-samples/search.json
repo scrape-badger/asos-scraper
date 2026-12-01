@@ -1,0 +1,2079 @@
+{
+  "market": "uk",
+  "searchTerm": "nike trainers",
+  "categoryName": null,
+  "total_results": 658,
+  "offset": 0,
+  "limit": 12,
+  "next_offset": 12,
+  "products": [
+    {
+      "id": 207050600,
+      "name": "Nike P-6000 trainers in white and metallic silver ",
+      "productCode": 137292900,
+      "brandName": "Nike",
+      "brandId": null,
+      "colour": "WHITE",
+      "colourWayId": 207050633,
+      "price": {
+        "current": {
+          "value": 109.99,
+          "text": "£109.99"
+        },
+        "previous": {
+          "value": null,
+          "text": ""
+        },
+        "rrp": {
+          "value": null,
+          "text": ""
+        },
+        "currency": "GBP",
+        "isMarkedDown": false,
+        "isOutletPrice": false,
+        "discountPercentage": null,
+        "discounted": null,
+        "lowestPriceInLast30Days": {
+          "value": null,
+          "text": ""
+        },
+        "context": null,
+        "additionalContexts": []
+      },
+      "url": "https://www.asos.com/nike/nike-p-6000-trainers-in-white-and-metallic-silver/prd/207050600#colourWayId-207050633",
+      "imageUrl": "https://images.asos-media.com/products/nike-p-6000-trainers-in-white-and-metallic-silver/207050600-1-white",
+      "additionalImageUrls": [
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-white-and-metallic-silver/207050600-2",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-white-and-metallic-silver/207050600-3",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-white-and-metallic-silver/207050600-4",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-white-and-metallic-silver/207050600-5"
+      ],
+      "images": [],
+      "variants": [],
+      "isSellingFast": true,
+      "isRestockingSoon": false,
+      "isInStock": null,
+      "gender": null,
+      "description": null,
+      "ratings": null,
+      "breadcrumbs": [],
+      "hasVariantColours": false,
+      "hasMultiplePrices": false,
+      "groupId": null,
+      "productType": "Product",
+      "videoUrl": null,
+      "videoAssetId": null,
+      "showVideo": false,
+      "isPromotion": false,
+      "isNew": false,
+      "sponsoredCampaignId": null,
+      "facetGroupings": [
+        {
+          "products": [
+            {
+              "productId": 207050600
+            },
+            {
+              "productId": 208080783
+            },
+            {
+              "productId": 209194390
+            },
+            {
+              "productId": 209723685
+            },
+            {
+              "productId": 209723856
+            },
+            {
+              "productId": 209724066
+            },
+            {
+              "productId": 209724565
+            },
+            {
+              "productId": 210136945
+            },
+            {
+              "productId": 210222814
+            },
+            {
+              "productId": 210222974
+            },
+            {
+              "productId": 210223154
+            },
+            {
+              "productId": 210223297
+            },
+            {
+              "productId": 210225101
+            },
+            {
+              "productId": 210767568
+            },
+            {
+              "productId": 210767790
+            },
+            {
+              "productId": 210767841
+            },
+            {
+              "productId": 210767929
+            },
+            {
+              "productId": 212058003
+            }
+          ],
+          "type": "SupplierColour"
+        }
+      ],
+      "advertisement": null,
+      "earlyAccess": null
+    },
+    {
+      "id": 208574534,
+      "name": "Nike P-6000 Utility trainers in burgundy",
+      "productCode": 147135266,
+      "brandName": "Nike",
+      "brandId": null,
+      "colour": "BURGUNDY",
+      "colourWayId": 208574545,
+      "price": {
+        "current": {
+          "value": 109.99,
+          "text": "£109.99"
+        },
+        "previous": {
+          "value": null,
+          "text": ""
+        },
+        "rrp": {
+          "value": null,
+          "text": ""
+        },
+        "currency": "GBP",
+        "isMarkedDown": false,
+        "isOutletPrice": false,
+        "discountPercentage": null,
+        "discounted": null,
+        "lowestPriceInLast30Days": {
+          "value": null,
+          "text": ""
+        },
+        "context": null,
+        "additionalContexts": []
+      },
+      "url": "https://www.asos.com/nike/nike-p-6000-utility-trainers-in-burgundy/prd/208574534#colourWayId-208574545",
+      "imageUrl": "https://images.asos-media.com/products/nike-p-6000-utility-trainers-in-burgundy/208574534-1-burgundy",
+      "additionalImageUrls": [
+        "https://images.asos-media.com/products/nike-p-6000-utility-trainers-in-burgundy/208574534-2",
+        "https://images.asos-media.com/products/nike-p-6000-utility-trainers-in-burgundy/208574534-3",
+        "https://images.asos-media.com/products/nike-p-6000-utility-trainers-in-burgundy/208574534-4",
+        "https://images.asos-media.com/products/nike-p-6000-utility-trainers-in-burgundy/208574534-5",
+        "https://images.asos-media.com/products/nike-p-6000-utility-trainers-in-burgundy/208574534-6"
+      ],
+      "images": [],
+      "variants": [],
+      "isSellingFast": true,
+      "isRestockingSoon": false,
+      "isInStock": null,
+      "gender": null,
+      "description": null,
+      "ratings": null,
+      "breadcrumbs": [],
+      "hasVariantColours": false,
+      "hasMultiplePrices": false,
+      "groupId": null,
+      "productType": "Product",
+      "videoUrl": null,
+      "videoAssetId": null,
+      "showVideo": false,
+      "isPromotion": false,
+      "isNew": false,
+      "sponsoredCampaignId": null,
+      "facetGroupings": [],
+      "advertisement": null,
+      "earlyAccess": null
+    },
+    {
+      "id": 210770539,
+      "name": "Nike P-6000 trainers in metallic & burgundy",
+      "productCode": 156623933,
+      "brandName": "Nike",
+      "brandId": null,
+      "colour": "SILVER",
+      "colourWayId": 210770553,
+      "price": {
+        "current": {
+          "value": 109.99,
+          "text": "£109.99"
+        },
+        "previous": {
+          "value": null,
+          "text": ""
+        },
+        "rrp": {
+          "value": null,
+          "text": ""
+        },
+        "currency": "GBP",
+        "isMarkedDown": false,
+        "isOutletPrice": false,
+        "discountPercentage": null,
+        "discounted": null,
+        "lowestPriceInLast30Days": {
+          "value": null,
+          "text": ""
+        },
+        "context": null,
+        "additionalContexts": [
+          {
+            "context": "APP_EARLY_ACCESS_PRE_SALE",
+            "current": {
+              "value": 76.99,
+              "text": "£76.99"
+            },
+            "discountPercentage": 30
+          }
+        ]
+      },
+      "url": "https://www.asos.com/nike/nike-p-6000-trainers-in-metallic-burgundy/prd/210770539#colourWayId-210770553",
+      "imageUrl": "https://images.asos-media.com/products/nike-p-6000-trainers-in-metallic-burgundy/210770539-1-silver",
+      "additionalImageUrls": [
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-metallic-burgundy/210770539-2",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-metallic-burgundy/210770539-3",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-metallic-burgundy/210770539-4",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-metallic-burgundy/210770539-5"
+      ],
+      "images": [],
+      "variants": [],
+      "isSellingFast": true,
+      "isRestockingSoon": false,
+      "isInStock": null,
+      "gender": null,
+      "description": null,
+      "ratings": null,
+      "breadcrumbs": [],
+      "hasVariantColours": false,
+      "hasMultiplePrices": false,
+      "groupId": null,
+      "productType": "Product",
+      "videoUrl": null,
+      "videoAssetId": null,
+      "showVideo": false,
+      "isPromotion": false,
+      "isNew": false,
+      "sponsoredCampaignId": null,
+      "facetGroupings": [
+        {
+          "products": [
+            {
+              "productId": 205296948
+            },
+            {
+              "productId": 206631053
+            },
+            {
+              "productId": 206633512
+            },
+            {
+              "productId": 207489181
+            },
+            {
+              "productId": 208072491
+            },
+            {
+              "productId": 209194116
+            },
+            {
+              "productId": 209202321
+            },
+            {
+              "productId": 209202603
+            },
+            {
+              "productId": 209202649
+            },
+            {
+              "productId": 209704581
+            },
+            {
+              "productId": 210224999
+            },
+            {
+              "productId": 210225164
+            },
+            {
+              "productId": 210225217
+            },
+            {
+              "productId": 210225298
+            },
+            {
+              "productId": 210770539
+            },
+            {
+              "productId": 210770595
+            },
+            {
+              "productId": 210770756
+            },
+            {
+              "productId": 210770780
+            },
+            {
+              "productId": 210770802
+            },
+            {
+              "productId": 212057440
+            },
+            {
+              "productId": 212058057
+            },
+            {
+              "productId": 212058730
+            }
+          ],
+          "type": "SupplierColour"
+        }
+      ],
+      "advertisement": null,
+      "earlyAccess": null
+    },
+    {
+      "id": 206631053,
+      "name": "Nike P-6000 trainers in silver and black",
+      "productCode": 135764974,
+      "brandName": "Nike",
+      "brandId": null,
+      "colour": "BLACK",
+      "colourWayId": 206631061,
+      "price": {
+        "current": {
+          "value": 109.99,
+          "text": "£109.99"
+        },
+        "previous": {
+          "value": null,
+          "text": ""
+        },
+        "rrp": {
+          "value": null,
+          "text": ""
+        },
+        "currency": "GBP",
+        "isMarkedDown": false,
+        "isOutletPrice": false,
+        "discountPercentage": null,
+        "discounted": null,
+        "lowestPriceInLast30Days": {
+          "value": null,
+          "text": ""
+        },
+        "context": null,
+        "additionalContexts": []
+      },
+      "url": "https://www.asos.com/nike/nike-p-6000-trainers-in-silver-and-black/prd/206631053#colourWayId-206631061",
+      "imageUrl": "https://images.asos-media.com/products/nike-p-6000-trainers-in-silver-and-black/206631053-1-black",
+      "additionalImageUrls": [
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-silver-and-black/206631053-2",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-silver-and-black/206631053-3",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-silver-and-black/206631053-4",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-silver-and-black/206631053-5"
+      ],
+      "images": [],
+      "variants": [],
+      "isSellingFast": true,
+      "isRestockingSoon": false,
+      "isInStock": null,
+      "gender": null,
+      "description": null,
+      "ratings": null,
+      "breadcrumbs": [],
+      "hasVariantColours": false,
+      "hasMultiplePrices": false,
+      "groupId": null,
+      "productType": "Product",
+      "videoUrl": null,
+      "videoAssetId": null,
+      "showVideo": false,
+      "isPromotion": false,
+      "isNew": false,
+      "sponsoredCampaignId": null,
+      "facetGroupings": [
+        {
+          "products": [
+            {
+              "productId": 205296948
+            },
+            {
+              "productId": 206631053
+            },
+            {
+              "productId": 206633512
+            },
+            {
+              "productId": 207489181
+            },
+            {
+              "productId": 208072491
+            },
+            {
+              "productId": 209194116
+            },
+            {
+              "productId": 209202321
+            },
+            {
+              "productId": 209202603
+            },
+            {
+              "productId": 209202649
+            },
+            {
+              "productId": 209704581
+            },
+            {
+              "productId": 210224999
+            },
+            {
+              "productId": 210225164
+            },
+            {
+              "productId": 210225217
+            },
+            {
+              "productId": 210225298
+            },
+            {
+              "productId": 210770539
+            },
+            {
+              "productId": 210770595
+            },
+            {
+              "productId": 210770756
+            },
+            {
+              "productId": 210770780
+            },
+            {
+              "productId": 210770802
+            },
+            {
+              "productId": 212057440
+            },
+            {
+              "productId": 212058057
+            },
+            {
+              "productId": 212058730
+            }
+          ],
+          "type": "SupplierColour"
+        }
+      ],
+      "advertisement": null,
+      "earlyAccess": null
+    },
+    {
+      "id": 202389207,
+      "name": "Nike Air Force 1 '07 trainers in triple white",
+      "productCode": 116554524,
+      "brandName": "Nike",
+      "brandId": null,
+      "colour": "TRIPLE WHITE",
+      "colourWayId": 202389212,
+      "price": {
+        "current": {
+          "value": 109.99,
+          "text": "£109.99"
+        },
+        "previous": {
+          "value": null,
+          "text": ""
+        },
+        "rrp": {
+          "value": null,
+          "text": ""
+        },
+        "currency": "GBP",
+        "isMarkedDown": false,
+        "isOutletPrice": false,
+        "discountPercentage": null,
+        "discounted": null,
+        "lowestPriceInLast30Days": {
+          "value": null,
+          "text": ""
+        },
+        "context": null,
+        "additionalContexts": []
+      },
+      "url": "https://www.asos.com/nike/nike-air-force-1-07-trainers-in-triple-white/prd/202389207#colourWayId-202389212",
+      "imageUrl": "https://images.asos-media.com/products/nike-air-force-1-07-trainers-in-triple-white/202389207-1-triplewhite",
+      "additionalImageUrls": [
+        "https://images.asos-media.com/products/nike-air-force-1-07-trainers-in-triple-white/202389207-2",
+        "https://images.asos-media.com/products/nike-air-force-1-07-trainers-in-triple-white/202389207-3",
+        "https://images.asos-media.com/products/nike-air-force-1-07-trainers-in-triple-white/202389207-4"
+      ],
+      "images": [],
+      "variants": [],
+      "isSellingFast": true,
+      "isRestockingSoon": false,
+      "isInStock": null,
+      "gender": null,
+      "description": null,
+      "ratings": null,
+      "breadcrumbs": [],
+      "hasVariantColours": false,
+      "hasMultiplePrices": false,
+      "groupId": null,
+      "productType": "Product",
+      "videoUrl": null,
+      "videoAssetId": null,
+      "showVideo": false,
+      "isPromotion": false,
+      "isNew": false,
+      "sponsoredCampaignId": null,
+      "facetGroupings": [
+        {
+          "products": [
+            {
+              "productId": 202329454
+            },
+            {
+              "productId": 202389207
+            },
+            {
+              "productId": 203496100
+            },
+            {
+              "productId": 209194292
+            },
+            {
+              "productId": 209194513
+            },
+            {
+              "productId": 210222579
+            },
+            {
+              "productId": 210222578
+            },
+            {
+              "productId": 210533524
+            },
+            {
+              "productId": 210767879
+            }
+          ],
+          "type": "SupplierColour"
+        }
+      ],
+      "advertisement": null,
+      "earlyAccess": null
+    },
+    {
+      "id": 206633512,
+      "name": "Nike P-6000 trainers in white and silver",
+      "productCode": 135761537,
+      "brandName": "Nike",
+      "brandId": null,
+      "colour": "WHITE",
+      "colourWayId": 206633514,
+      "price": {
+        "current": {
+          "value": 109.99,
+          "text": "£109.99"
+        },
+        "previous": {
+          "value": null,
+          "text": ""
+        },
+        "rrp": {
+          "value": null,
+          "text": ""
+        },
+        "currency": "GBP",
+        "isMarkedDown": false,
+        "isOutletPrice": false,
+        "discountPercentage": null,
+        "discounted": null,
+        "lowestPriceInLast30Days": {
+          "value": null,
+          "text": ""
+        },
+        "context": null,
+        "additionalContexts": []
+      },
+      "url": "https://www.asos.com/nike/nike-p-6000-trainers-in-white-and-silver/prd/206633512#colourWayId-206633514",
+      "imageUrl": "https://images.asos-media.com/products/nike-p-6000-trainers-in-white-and-silver/206633512-1-white",
+      "additionalImageUrls": [
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-white-and-silver/206633512-2",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-white-and-silver/206633512-3",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-white-and-silver/206633512-4",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-white-and-silver/206633512-5"
+      ],
+      "images": [],
+      "variants": [],
+      "isSellingFast": true,
+      "isRestockingSoon": false,
+      "isInStock": null,
+      "gender": null,
+      "description": null,
+      "ratings": null,
+      "breadcrumbs": [],
+      "hasVariantColours": false,
+      "hasMultiplePrices": false,
+      "groupId": null,
+      "productType": "Product",
+      "videoUrl": null,
+      "videoAssetId": null,
+      "showVideo": false,
+      "isPromotion": false,
+      "isNew": false,
+      "sponsoredCampaignId": null,
+      "facetGroupings": [
+        {
+          "products": [
+            {
+              "productId": 205296948
+            },
+            {
+              "productId": 206631053
+            },
+            {
+              "productId": 206633512
+            },
+            {
+              "productId": 207489181
+            },
+            {
+              "productId": 208072491
+            },
+            {
+              "productId": 209194116
+            },
+            {
+              "productId": 209202321
+            },
+            {
+              "productId": 209202603
+            },
+            {
+              "productId": 209202649
+            },
+            {
+              "productId": 209704581
+            },
+            {
+              "productId": 210224999
+            },
+            {
+              "productId": 210225164
+            },
+            {
+              "productId": 210225217
+            },
+            {
+              "productId": 210225298
+            },
+            {
+              "productId": 210770539
+            },
+            {
+              "productId": 210770595
+            },
+            {
+              "productId": 210770756
+            },
+            {
+              "productId": 210770780
+            },
+            {
+              "productId": 210770802
+            },
+            {
+              "productId": 212057440
+            },
+            {
+              "productId": 212058057
+            },
+            {
+              "productId": 212058730
+            }
+          ],
+          "type": "SupplierColour"
+        }
+      ],
+      "advertisement": null,
+      "earlyAccess": null
+    },
+    {
+      "id": 209724066,
+      "name": "Nike P-6000 trainers in off white suede",
+      "productCode": 152668711,
+      "brandName": "Nike",
+      "brandId": null,
+      "colour": "WHITE",
+      "colourWayId": 209724068,
+      "price": {
+        "current": {
+          "value": 109.99,
+          "text": "£109.99"
+        },
+        "previous": {
+          "value": null,
+          "text": ""
+        },
+        "rrp": {
+          "value": null,
+          "text": ""
+        },
+        "currency": "GBP",
+        "isMarkedDown": false,
+        "isOutletPrice": false,
+        "discountPercentage": null,
+        "discounted": null,
+        "lowestPriceInLast30Days": {
+          "value": null,
+          "text": ""
+        },
+        "context": null,
+        "additionalContexts": []
+      },
+      "url": "https://www.asos.com/nike/nike-p-6000-trainers-in-off-white-suede/prd/209724066#colourWayId-209724068",
+      "imageUrl": "https://images.asos-media.com/products/nike-p-6000-trainers-in-off-white-suede/209724066-1-white",
+      "additionalImageUrls": [
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-off-white-suede/209724066-2",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-off-white-suede/209724066-3",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-off-white-suede/209724066-4",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-off-white-suede/209724066-5"
+      ],
+      "images": [],
+      "variants": [],
+      "isSellingFast": true,
+      "isRestockingSoon": false,
+      "isInStock": null,
+      "gender": null,
+      "description": null,
+      "ratings": null,
+      "breadcrumbs": [],
+      "hasVariantColours": false,
+      "hasMultiplePrices": false,
+      "groupId": null,
+      "productType": "Product",
+      "videoUrl": null,
+      "videoAssetId": null,
+      "showVideo": false,
+      "isPromotion": false,
+      "isNew": false,
+      "sponsoredCampaignId": null,
+      "facetGroupings": [
+        {
+          "products": [
+            {
+              "productId": 207050600
+            },
+            {
+              "productId": 208080783
+            },
+            {
+              "productId": 209194390
+            },
+            {
+              "productId": 209723685
+            },
+            {
+              "productId": 209723856
+            },
+            {
+              "productId": 209724066
+            },
+            {
+              "productId": 209724565
+            },
+            {
+              "productId": 210136945
+            },
+            {
+              "productId": 210222814
+            },
+            {
+              "productId": 210222974
+            },
+            {
+              "productId": 210223154
+            },
+            {
+              "productId": 210223297
+            },
+            {
+              "productId": 210225101
+            },
+            {
+              "productId": 210767568
+            },
+            {
+              "productId": 210767790
+            },
+            {
+              "productId": 210767841
+            },
+            {
+              "productId": 210767929
+            },
+            {
+              "productId": 212058003
+            }
+          ],
+          "type": "SupplierColour"
+        }
+      ],
+      "advertisement": null,
+      "earlyAccess": null
+    },
+    {
+      "id": 210767636,
+      "name": "Nike P-6000 Winter Tech suede trainers in triple black",
+      "productCode": 156620973,
+      "brandName": "Nike",
+      "brandId": null,
+      "colour": "TRIPLE BLACK",
+      "colourWayId": 210767638,
+      "price": {
+        "current": {
+          "value": 119.99,
+          "text": "£119.99"
+        },
+        "previous": {
+          "value": null,
+          "text": ""
+        },
+        "rrp": {
+          "value": null,
+          "text": ""
+        },
+        "currency": "GBP",
+        "isMarkedDown": false,
+        "isOutletPrice": false,
+        "discountPercentage": null,
+        "discounted": null,
+        "lowestPriceInLast30Days": {
+          "value": null,
+          "text": ""
+        },
+        "context": null,
+        "additionalContexts": [
+          {
+            "context": "APP_EARLY_ACCESS_PRE_SALE",
+            "current": {
+              "value": 95.99,
+              "text": "£95.99"
+            },
+            "discountPercentage": 20
+          }
+        ]
+      },
+      "url": "https://www.asos.com/nike/nike-p-6000-winter-tech-suede-trainers-in-triple-black/prd/210767636#colourWayId-210767638",
+      "imageUrl": "https://images.asos-media.com/products/nike-p-6000-winter-tech-suede-trainers-in-triple-black/210767636-1-tripleblack",
+      "additionalImageUrls": [
+        "https://images.asos-media.com/products/nike-p-6000-winter-tech-suede-trainers-in-triple-black/210767636-2",
+        "https://images.asos-media.com/products/nike-p-6000-winter-tech-suede-trainers-in-triple-black/210767636-3",
+        "https://images.asos-media.com/products/nike-p-6000-winter-tech-suede-trainers-in-triple-black/210767636-4",
+        "https://images.asos-media.com/products/nike-p-6000-winter-tech-suede-trainers-in-triple-black/210767636-5"
+      ],
+      "images": [],
+      "variants": [],
+      "isSellingFast": true,
+      "isRestockingSoon": false,
+      "isInStock": null,
+      "gender": null,
+      "description": null,
+      "ratings": null,
+      "breadcrumbs": [],
+      "hasVariantColours": false,
+      "hasMultiplePrices": false,
+      "groupId": null,
+      "productType": "Product",
+      "videoUrl": null,
+      "videoAssetId": null,
+      "showVideo": false,
+      "isPromotion": false,
+      "isNew": false,
+      "sponsoredCampaignId": null,
+      "facetGroupings": [],
+      "advertisement": null,
+      "earlyAccess": null
+    },
+    {
+      "id": 208581217,
+      "name": "Nike P-6000 trainers in triple black",
+      "productCode": 147144238,
+      "brandName": "Nike",
+      "brandId": null,
+      "colour": "BLACK",
+      "colourWayId": 208581221,
+      "price": {
+        "current": {
+          "value": 109.99,
+          "text": "£109.99"
+        },
+        "previous": {
+          "value": null,
+          "text": ""
+        },
+        "rrp": {
+          "value": null,
+          "text": ""
+        },
+        "currency": "GBP",
+        "isMarkedDown": false,
+        "isOutletPrice": false,
+        "discountPercentage": null,
+        "discounted": null,
+        "lowestPriceInLast30Days": {
+          "value": null,
+          "text": ""
+        },
+        "context": null,
+        "additionalContexts": []
+      },
+      "url": "https://www.asos.com/nike/nike-p-6000-trainers-in-triple-black/prd/208581217#colourWayId-208581221",
+      "imageUrl": "https://images.asos-media.com/products/nike-p-6000-trainers-in-triple-black/208581217-1-black",
+      "additionalImageUrls": [
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-triple-black/208581217-2",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-triple-black/208581217-3",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-triple-black/208581217-4",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-triple-black/208581217-5"
+      ],
+      "images": [],
+      "variants": [],
+      "isSellingFast": true,
+      "isRestockingSoon": false,
+      "isInStock": null,
+      "gender": null,
+      "description": null,
+      "ratings": null,
+      "breadcrumbs": [],
+      "hasVariantColours": false,
+      "hasMultiplePrices": false,
+      "groupId": null,
+      "productType": "Product",
+      "videoUrl": null,
+      "videoAssetId": null,
+      "showVideo": false,
+      "isPromotion": false,
+      "isNew": false,
+      "sponsoredCampaignId": null,
+      "facetGroupings": [
+        {
+          "products": [
+            {
+              "productId": 207050504
+            },
+            {
+              "productId": 208581217
+            }
+          ],
+          "type": "SupplierColour"
+        }
+      ],
+      "advertisement": null,
+      "earlyAccess": null
+    },
+    {
+      "id": 208072065,
+      "name": "Nike Air Max Moto 2K unisex trainers in white and silver",
+      "productCode": 142394696,
+      "brandName": "Nike",
+      "brandId": null,
+      "colour": "WHITE",
+      "colourWayId": 208072070,
+      "price": {
+        "current": {
+          "value": 119.99,
+          "text": "£119.99"
+        },
+        "previous": {
+          "value": null,
+          "text": ""
+        },
+        "rrp": {
+          "value": null,
+          "text": ""
+        },
+        "currency": "GBP",
+        "isMarkedDown": false,
+        "isOutletPrice": false,
+        "discountPercentage": null,
+        "discounted": null,
+        "lowestPriceInLast30Days": {
+          "value": null,
+          "text": ""
+        },
+        "context": null,
+        "additionalContexts": []
+      },
+      "url": "https://www.asos.com/nike/nike-air-max-moto-2k-unisex-trainers-in-white-and-silver/prd/208072065#colourWayId-208072070",
+      "imageUrl": "https://images.asos-media.com/products/nike-air-max-moto-2k-unisex-trainers-in-white-and-silver/208072065-1-white",
+      "additionalImageUrls": [
+        "https://images.asos-media.com/products/nike-air-max-moto-2k-unisex-trainers-in-white-and-silver/208072065-2",
+        "https://images.asos-media.com/products/nike-air-max-moto-2k-unisex-trainers-in-white-and-silver/208072065-3",
+        "https://images.asos-media.com/products/nike-air-max-moto-2k-unisex-trainers-in-white-and-silver/208072065-4",
+        "https://images.asos-media.com/products/nike-air-max-moto-2k-unisex-trainers-in-white-and-silver/208072065-5"
+      ],
+      "images": [],
+      "variants": [],
+      "isSellingFast": true,
+      "isRestockingSoon": false,
+      "isInStock": null,
+      "gender": null,
+      "description": null,
+      "ratings": null,
+      "breadcrumbs": [],
+      "hasVariantColours": false,
+      "hasMultiplePrices": false,
+      "groupId": null,
+      "productType": "Product",
+      "videoUrl": null,
+      "videoAssetId": null,
+      "showVideo": false,
+      "isPromotion": false,
+      "isNew": false,
+      "sponsoredCampaignId": null,
+      "facetGroupings": [
+        {
+          "products": [
+            {
+              "productId": 208072065
+            },
+            {
+              "productId": 208072233
+            },
+            {
+              "productId": 208072535
+            },
+            {
+              "productId": 208575297
+            },
+            {
+              "productId": 209202372
+            },
+            {
+              "productId": 209202407
+            },
+            {
+              "productId": 209202440
+            },
+            {
+              "productId": 209202473
+            },
+            {
+              "productId": 209202741
+            },
+            {
+              "productId": 209202773
+            },
+            {
+              "productId": 209704167
+            },
+            {
+              "productId": 209704287
+            },
+            {
+              "productId": 210224887
+            },
+            {
+              "productId": 210225056
+            },
+            {
+              "productId": 210225162
+            },
+            {
+              "productId": 210225163
+            },
+            {
+              "productId": 210225271
+            },
+            {
+              "productId": 210225329
+            },
+            {
+              "productId": 210578608
+            },
+            {
+              "productId": 210770509
+            },
+            {
+              "productId": 210770618
+            },
+            {
+              "productId": 210770824
+            },
+            {
+              "productId": 210770840
+            },
+            {
+              "productId": 210771106
+            },
+            {
+              "productId": 210785617
+            }
+          ],
+          "type": "SupplierColour"
+        }
+      ],
+      "advertisement": null,
+      "earlyAccess": null
+    },
+    {
+      "id": 203496100,
+      "name": "Nike Air Force 1 '07 trainers in white and black ",
+      "productCode": 116894285,
+      "brandName": "Nike",
+      "brandId": null,
+      "colour": "White/black",
+      "colourWayId": 203496101,
+      "price": {
+        "current": {
+          "value": 109.99,
+          "text": "£109.99"
+        },
+        "previous": {
+          "value": null,
+          "text": ""
+        },
+        "rrp": {
+          "value": null,
+          "text": ""
+        },
+        "currency": "GBP",
+        "isMarkedDown": false,
+        "isOutletPrice": false,
+        "discountPercentage": null,
+        "discounted": null,
+        "lowestPriceInLast30Days": {
+          "value": null,
+          "text": ""
+        },
+        "context": null,
+        "additionalContexts": []
+      },
+      "url": "https://www.asos.com/nike/nike-air-force-1-07-trainers-in-white-and-black/prd/203496100#colourWayId-203496101",
+      "imageUrl": "https://images.asos-media.com/products/nike-air-force-1-07-trainers-in-white-and-black/203496100-1-whiteblack",
+      "additionalImageUrls": [
+        "https://images.asos-media.com/products/nike-air-force-1-07-trainers-in-white-and-black/203496100-2",
+        "https://images.asos-media.com/products/nike-air-force-1-07-trainers-in-white-and-black/203496100-3",
+        "https://images.asos-media.com/products/nike-air-force-1-07-trainers-in-white-and-black/203496100-4",
+        "https://images.asos-media.com/products/nike-air-force-1-07-trainers-in-white-and-black/203496100-5"
+      ],
+      "images": [],
+      "variants": [],
+      "isSellingFast": true,
+      "isRestockingSoon": false,
+      "isInStock": null,
+      "gender": null,
+      "description": null,
+      "ratings": null,
+      "breadcrumbs": [],
+      "hasVariantColours": false,
+      "hasMultiplePrices": false,
+      "groupId": null,
+      "productType": "Product",
+      "videoUrl": null,
+      "videoAssetId": null,
+      "showVideo": false,
+      "isPromotion": false,
+      "isNew": false,
+      "sponsoredCampaignId": null,
+      "facetGroupings": [
+        {
+          "products": [
+            {
+              "productId": 202329454
+            },
+            {
+              "productId": 202389207
+            },
+            {
+              "productId": 203496100
+            },
+            {
+              "productId": 209194292
+            },
+            {
+              "productId": 209194513
+            },
+            {
+              "productId": 210222579
+            },
+            {
+              "productId": 210222578
+            },
+            {
+              "productId": 210533524
+            },
+            {
+              "productId": 210767879
+            }
+          ],
+          "type": "SupplierColour"
+        }
+      ],
+      "advertisement": null,
+      "earlyAccess": null
+    },
+    {
+      "id": 210770595,
+      "name": "Nike P-6000 trainers in burgundy & blue",
+      "productCode": 156623932,
+      "brandName": "Nike",
+      "brandId": null,
+      "colour": "BURGUNDY",
+      "colourWayId": 210770607,
+      "price": {
+        "current": {
+          "value": 109.99,
+          "text": "£109.99"
+        },
+        "previous": {
+          "value": null,
+          "text": ""
+        },
+        "rrp": {
+          "value": null,
+          "text": ""
+        },
+        "currency": "GBP",
+        "isMarkedDown": false,
+        "isOutletPrice": false,
+        "discountPercentage": null,
+        "discounted": null,
+        "lowestPriceInLast30Days": {
+          "value": null,
+          "text": ""
+        },
+        "context": null,
+        "additionalContexts": [
+          {
+            "context": "APP_EARLY_ACCESS_PRE_SALE",
+            "current": {
+              "value": 93.49,
+              "text": "£93.49"
+            },
+            "discountPercentage": 15
+          }
+        ]
+      },
+      "url": "https://www.asos.com/nike/nike-p-6000-trainers-in-burgundy-blue/prd/210770595#colourWayId-210770607",
+      "imageUrl": "https://images.asos-media.com/products/nike-p-6000-trainers-in-burgundy-blue/210770595-1-burgundy",
+      "additionalImageUrls": [
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-burgundy-blue/210770595-2",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-burgundy-blue/210770595-3",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-burgundy-blue/210770595-4",
+        "https://images.asos-media.com/products/nike-p-6000-trainers-in-burgundy-blue/210770595-5"
+      ],
+      "images": [],
+      "variants": [],
+      "isSellingFast": true,
+      "isRestockingSoon": false,
+      "isInStock": null,
+      "gender": null,
+      "description": null,
+      "ratings": null,
+      "breadcrumbs": [],
+      "hasVariantColours": false,
+      "hasMultiplePrices": false,
+      "groupId": null,
+      "productType": "Product",
+      "videoUrl": null,
+      "videoAssetId": null,
+      "showVideo": false,
+      "isPromotion": false,
+      "isNew": false,
+      "sponsoredCampaignId": null,
+      "facetGroupings": [
+        {
+          "products": [
+            {
+              "productId": 205296948
+            },
+            {
+              "productId": 206631053
+            },
+            {
+              "productId": 206633512
+            },
+            {
+              "productId": 207489181
+            },
+            {
+              "productId": 208072491
+            },
+            {
+              "productId": 209194116
+            },
+            {
+              "productId": 209202321
+            },
+            {
+              "productId": 209202603
+            },
+            {
+              "productId": 209202649
+            },
+            {
+              "productId": 209704581
+            },
+            {
+              "productId": 210224999
+            },
+            {
+              "productId": 210225164
+            },
+            {
+              "productId": 210225217
+            },
+            {
+              "productId": 210225298
+            },
+            {
+              "productId": 210770539
+            },
+            {
+              "productId": 210770595
+            },
+            {
+              "productId": 210770756
+            },
+            {
+              "productId": 210770780
+            },
+            {
+              "productId": 210770802
+            },
+            {
+              "productId": 212057440
+            },
+            {
+              "productId": 212058057
+            },
+            {
+              "productId": 212058730
+            }
+          ],
+          "type": "SupplierColour"
+        }
+      ],
+      "advertisement": null,
+      "earlyAccess": null
+    }
+  ],
+  "facets": [
+    {
+      "id": "range",
+      "name": "Sale/New Season",
+      "facetValues": [
+        {
+          "count": 390,
+          "id": "new_season",
+          "name": "New Season",
+          "isSelected": false
+        },
+        {
+          "count": 268,
+          "id": "sale",
+          "name": "Sale",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "freshness_band",
+      "name": "New in date",
+      "facetValues": [
+        {
+          "count": 1,
+          "id": "1",
+          "name": "Today",
+          "isSelected": false
+        },
+        {
+          "count": 34,
+          "id": "3",
+          "name": "Last 7 Days",
+          "isSelected": false
+        },
+        {
+          "count": 39,
+          "id": "4",
+          "name": "Last 14 Days",
+          "isSelected": false
+        },
+        {
+          "count": 66,
+          "id": "5",
+          "name": "Last 28 Days",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "floor",
+      "name": "Gender",
+      "facetValues": [
+        {
+          "count": 302,
+          "id": "1001",
+          "name": "Men",
+          "isSelected": false
+        },
+        {
+          "count": 371,
+          "id": "1000",
+          "name": "Women",
+          "isSelected": false
+        },
+        {
+          "count": 15,
+          "id": "2001",
+          "name": "Unisex",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "attribute_10992",
+      "name": "Category",
+      "facetValues": [
+        {
+          "count": 654,
+          "id": "61388",
+          "name": "Footwear",
+          "isSelected": false
+        },
+        {
+          "count": 4,
+          "id": "61386",
+          "name": "Underwear & Nightwear",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "attribute_1047",
+      "name": "Product Type",
+      "facetValues": [
+        {
+          "count": 651,
+          "id": "8606",
+          "name": "Trainers",
+          "isSelected": false
+        },
+        {
+          "count": 4,
+          "id": "8366",
+          "name": "Socks",
+          "isSelected": false
+        },
+        {
+          "count": 2,
+          "id": "10774",
+          "name": "Sliders",
+          "isSelected": false
+        },
+        {
+          "count": 1,
+          "id": "17943",
+          "name": "Clogs",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "attribute_1046",
+      "name": "Style",
+      "facetValues": [
+        {
+          "count": 63,
+          "id": "8317",
+          "name": "Chunky",
+          "isSelected": false
+        },
+        {
+          "count": 51,
+          "id": "8616",
+          "name": "Plimsoll",
+          "isSelected": false
+        },
+        {
+          "count": 16,
+          "id": "61468",
+          "name": "Other",
+          "isSelected": false
+        },
+        {
+          "count": 4,
+          "id": "10793",
+          "name": "Trainer Socks",
+          "isSelected": false
+        },
+        {
+          "count": 3,
+          "id": "8630",
+          "name": "Hi Top",
+          "isSelected": false
+        },
+        {
+          "count": 1,
+          "id": "8631",
+          "name": "Chukka",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "attribute_10159",
+      "name": "Trainer Style",
+      "facetValues": [
+        {
+          "count": 338,
+          "id": "11036",
+          "name": "Nike Other",
+          "isSelected": false
+        },
+        {
+          "count": 59,
+          "id": "9216",
+          "name": "Nike Air Force 1",
+          "isSelected": false
+        },
+        {
+          "count": 51,
+          "id": "63031",
+          "name": "Nike P-6000",
+          "isSelected": false
+        },
+        {
+          "count": 36,
+          "id": "7602",
+          "name": "Nike Air Max",
+          "isSelected": false
+        },
+        {
+          "count": 33,
+          "id": "63029",
+          "name": "Nike Dunk",
+          "isSelected": false
+        },
+        {
+          "count": 25,
+          "id": "75020",
+          "name": "Nike Zoom Vomero 5",
+          "isSelected": false
+        },
+        {
+          "count": 22,
+          "id": "75026",
+          "name": "Nike Vomero 18",
+          "isSelected": false
+        },
+        {
+          "count": 18,
+          "id": "7606",
+          "name": "Other Trainer Styles",
+          "isSelected": false
+        },
+        {
+          "count": 16,
+          "id": "11039",
+          "name": "Nike Air Max 90",
+          "isSelected": false
+        },
+        {
+          "count": 10,
+          "id": "7596",
+          "name": "Nike Cortez",
+          "isSelected": false
+        },
+        {
+          "count": 9,
+          "id": "75017",
+          "name": "Nike Free Metcon",
+          "isSelected": false
+        },
+        {
+          "count": 7,
+          "id": "63028",
+          "name": "Jordan 1",
+          "isSelected": false
+        },
+        {
+          "count": 6,
+          "id": "75022",
+          "name": "Nike Shox Z",
+          "isSelected": false
+        },
+        {
+          "count": 5,
+          "id": "75014",
+          "name": "Nike Shox TL",
+          "isSelected": false
+        },
+        {
+          "count": 4,
+          "id": "75012",
+          "name": "Nike Journey Run",
+          "isSelected": false
+        },
+        {
+          "count": 3,
+          "id": "75015",
+          "name": "Nike LD-1000",
+          "isSelected": false
+        },
+        {
+          "count": 2,
+          "id": "63030",
+          "name": "Nike Shox",
+          "isSelected": false
+        },
+        {
+          "count": 2,
+          "id": "75025",
+          "name": "Nike Air Max Muse",
+          "isSelected": false
+        },
+        {
+          "count": 1,
+          "id": "11008",
+          "name": "Nike Blazer",
+          "isSelected": false
+        },
+        {
+          "count": 1,
+          "id": "11018",
+          "name": "Nike Air Max 95",
+          "isSelected": false
+        },
+        {
+          "count": 1,
+          "id": "11314",
+          "name": "Nike React",
+          "isSelected": false
+        },
+        {
+          "count": 1,
+          "id": "75021",
+          "name": "Nike Air Max DN8",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "brand",
+      "name": "Brand",
+      "facetValues": [
+        {
+          "count": 1,
+          "id": "2943",
+          "name": "Fred Perry",
+          "isSelected": false
+        },
+        {
+          "count": 28,
+          "id": "14269",
+          "name": "Jordan",
+          "isSelected": false
+        },
+        {
+          "count": 388,
+          "id": "2986",
+          "name": "Nike",
+          "isSelected": false
+        },
+        {
+          "count": 188,
+          "id": "15176",
+          "name": "Nike Running",
+          "isSelected": false
+        },
+        {
+          "count": 53,
+          "id": "15177",
+          "name": "Nike Training",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "base_colour",
+      "name": "Colour",
+      "facetValues": [
+        {
+          "count": 178,
+          "id": "5",
+          "name": "White",
+          "isSelected": false
+        },
+        {
+          "count": 141,
+          "id": "4",
+          "name": "Black",
+          "isSelected": false
+        },
+        {
+          "count": 99,
+          "id": "16",
+          "name": "Grey",
+          "isSelected": false
+        },
+        {
+          "count": 58,
+          "id": "10",
+          "name": "Brown",
+          "isSelected": false
+        },
+        {
+          "count": 50,
+          "id": "9",
+          "name": "Pink",
+          "isSelected": false
+        },
+        {
+          "count": 37,
+          "id": "2",
+          "name": "Green",
+          "isSelected": false
+        },
+        {
+          "count": 21,
+          "id": "1",
+          "name": "Red",
+          "isSelected": false
+        },
+        {
+          "count": 19,
+          "id": "3",
+          "name": "Blue",
+          "isSelected": false
+        },
+        {
+          "count": 15,
+          "id": "12",
+          "name": "Silver",
+          "isSelected": false
+        },
+        {
+          "count": 14,
+          "id": "37",
+          "name": "Neutral",
+          "isSelected": false
+        },
+        {
+          "count": 8,
+          "id": "7",
+          "name": "Orange",
+          "isSelected": false
+        },
+        {
+          "count": 6,
+          "id": "8",
+          "name": "Purple",
+          "isSelected": false
+        },
+        {
+          "count": 5,
+          "id": "33",
+          "name": "Navy",
+          "isSelected": false
+        },
+        {
+          "count": 3,
+          "id": "6",
+          "name": "Yellow",
+          "isSelected": false
+        },
+        {
+          "count": 2,
+          "id": "11",
+          "name": "Gold",
+          "isSelected": false
+        },
+        {
+          "count": 2,
+          "id": "17",
+          "name": "Multi",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "size",
+      "name": "Size",
+      "facetValues": [
+        {
+          "count": 3,
+          "id": "278",
+          "name": "S",
+          "isSelected": false
+        },
+        {
+          "count": 1,
+          "id": "276",
+          "name": "L",
+          "isSelected": false
+        },
+        {
+          "count": 2,
+          "id": "318",
+          "name": "XL",
+          "isSelected": false
+        },
+        {
+          "count": 56,
+          "id": "6396",
+          "name": "UK 2.5",
+          "isSelected": false
+        },
+        {
+          "count": 188,
+          "id": "3255",
+          "name": "UK 3",
+          "isSelected": false
+        },
+        {
+          "count": 235,
+          "id": "6397",
+          "name": "UK 3.5",
+          "isSelected": false
+        },
+        {
+          "count": 210,
+          "id": "115",
+          "name": "UK 4",
+          "isSelected": false
+        },
+        {
+          "count": 227,
+          "id": "5956",
+          "name": "UK 4.5",
+          "isSelected": false
+        },
+        {
+          "count": 187,
+          "id": "3256",
+          "name": "UK 5",
+          "isSelected": false
+        },
+        {
+          "count": 343,
+          "id": "5957",
+          "name": "UK 5.5",
+          "isSelected": false
+        },
+        {
+          "count": 395,
+          "id": "116",
+          "name": "UK 6",
+          "isSelected": false
+        },
+        {
+          "count": 358,
+          "id": "6398",
+          "name": "UK 6.5",
+          "isSelected": false
+        },
+        {
+          "count": 308,
+          "id": "3257",
+          "name": "UK 7",
+          "isSelected": false
+        },
+        {
+          "count": 334,
+          "id": "5340",
+          "name": "UK 7.5",
+          "isSelected": false
+        },
+        {
+          "count": 319,
+          "id": "117",
+          "name": "UK 8",
+          "isSelected": false
+        },
+        {
+          "count": 327,
+          "id": "5341",
+          "name": "UK 8.5",
+          "isSelected": false
+        },
+        {
+          "count": 330,
+          "id": "3258",
+          "name": "UK 9",
+          "isSelected": false
+        },
+        {
+          "count": 215,
+          "id": "5342",
+          "name": "UK 9.5",
+          "isSelected": false
+        },
+        {
+          "count": 138,
+          "id": "110",
+          "name": "UK 10",
+          "isSelected": false
+        },
+        {
+          "count": 127,
+          "id": "5338",
+          "name": "UK 10.5",
+          "isSelected": false
+        },
+        {
+          "count": 139,
+          "id": "3254",
+          "name": "UK 11",
+          "isSelected": false
+        },
+        {
+          "count": 146,
+          "id": "6978",
+          "name": "UK 11.5",
+          "isSelected": false
+        },
+        {
+          "count": 143,
+          "id": "111",
+          "name": "UK 12",
+          "isSelected": false
+        },
+        {
+          "count": 131,
+          "id": "5339",
+          "name": "UK 13",
+          "isSelected": false
+        },
+        {
+          "count": 43,
+          "id": "112",
+          "name": "UK 14",
+          "isSelected": false
+        },
+        {
+          "count": 6,
+          "id": "120081",
+          "name": "UK 6 (EU 40)",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "discount_band",
+      "name": "Discount %",
+      "facetValues": [
+        {
+          "count": 20,
+          "id": "6",
+          "name": "60% or more",
+          "isSelected": false
+        },
+        {
+          "count": 37,
+          "id": "5",
+          "name": "50% - 60%",
+          "isSelected": false
+        },
+        {
+          "count": 50,
+          "id": "4",
+          "name": "40% - 50%",
+          "isSelected": false
+        },
+        {
+          "count": 37,
+          "id": "3",
+          "name": "30% - 40%",
+          "isSelected": false
+        },
+        {
+          "count": 52,
+          "id": "2",
+          "name": "20% - 30%",
+          "isSelected": false
+        },
+        {
+          "count": 72,
+          "id": "1",
+          "name": "Up to 20%",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Single-Column",
+      "facetType": "TextMultiSelect",
+      "hasSelectedValues": false
+    },
+    {
+      "id": "currentprice",
+      "name": "Price Range",
+      "facetValues": [
+        {
+          "count": 1,
+          "id": "7.99",
+          "name": "7.99",
+          "isSelected": false
+        },
+        {
+          "count": 1,
+          "id": "199.99",
+          "name": "199.99",
+          "isSelected": false
+        }
+      ],
+      "displayStyle": "Price-Slider",
+      "facetType": "Range",
+      "hasSelectedValues": false
+    }
+  ],
+  "search_mode": "semantic",
+  "searchPassMeta": {
+    "isPartial": false,
+    "isSpellcheck": false,
+    "searchPass": [],
+    "alternateSearchTerms": []
+  },
+  "redirectUrl": ""
+}

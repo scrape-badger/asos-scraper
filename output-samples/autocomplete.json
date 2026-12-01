@@ -1,0 +1,93 @@
+{
+  "market": "uk",
+  "suggestionGroups": [
+    {
+      "indexName": "searchterms",
+      "indexTitle": "searchterms",
+      "suggestions": [
+        {
+          "searchTerm": "nike",
+          "numberOfResults": 2330
+        },
+        {
+          "searchTerm": "nike trainers",
+          "numberOfResults": 650
+        },
+        {
+          "searchTerm": "nike air force 1",
+          "numberOfResults": 68
+        },
+        {
+          "searchTerm": "nike socks",
+          "numberOfResults": 44
+        },
+        {
+          "searchTerm": "nike p6000",
+          "numberOfResults": 50
+        },
+        {
+          "searchTerm": "nike hoodie",
+          "numberOfResults": 132
+        },
+        {
+          "searchTerm": "nike p-6000",
+          "numberOfResults": 50
+        },
+        {
+          "searchTerm": "nike joggers",
+          "numberOfResults": 166
+        },
+        {
+          "searchTerm": "nike air max 90",
+          "numberOfResults": 17
+        },
+        {
+          "searchTerm": "nike vomero plus",
+          "numberOfResults": 30
+        }
+      ]
+    }
+  ],
+  "suggestions": [
+    {
+      "searchTerm": "nike",
+      "numberOfResults": 2330
+    },
+    {
+      "searchTerm": "nike trainers",
+      "numberOfResults": 650
+    },
+    {
+      "searchTerm": "nike air force 1",
+      "numberOfResults": 68
+    },
+    {
+      "searchTerm": "nike socks",
+      "numberOfResults": 44
+    },
+    {
+      "searchTerm": "nike p6000",
+      "numberOfResults": 50
+    },
+    {
+      "searchTerm": "nike hoodie",
+      "numberOfResults": 132
+    },
+    {
+      "searchTerm": "nike p-6000",
+      "numberOfResults": 50
+    },
+    {
+      "searchTerm": "nike joggers",
+      "numberOfResults": 166
+    },
+    {
+      "searchTerm": "nike air max 90",
+      "numberOfResults": 17
+    },
+    {
+      "searchTerm": "nike vomero plus",
+      "numberOfResults": 30
+    }
+  ]
+}

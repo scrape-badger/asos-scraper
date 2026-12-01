@@ -1,0 +1,2318 @@
+{
+  "market": "uk",
+  "product": {
+    "id": 202389207,
+    "name": "Nike Air Force 1 '07 trainers in triple white ",
+    "productCode": "116554524",
+    "brandName": "Nike",
+    "brandId": 2986,
+    "colour": null,
+    "colourWayId": null,
+    "price": {
+      "current": {
+        "value": 109.99,
+        "text": "£109.99",
+        "versionId": "REGP0000020002000000035521228",
+        "conversionId": "0"
+      },
+      "previous": {
+        "value": 109.99,
+        "text": "£109.99",
+        "versionId": "REGP0000020002000000035521228",
+        "conversionId": "0"
+      },
+      "rrp": {
+        "value": null,
+        "text": null,
+        "versionId": "REGP0000020002000000035521228",
+        "conversionId": "0"
+      },
+      "currency": "GBP",
+      "isMarkedDown": false,
+      "isOutletPrice": false,
+      "discountPercentage": 0.0,
+      "xrp": {
+        "value": 109.99,
+        "text": "£109.99",
+        "versionId": "REGP0000020002000000035521228",
+        "conversionId": "0"
+      },
+      "startDateTime": "2026-12-01T08:00:59Z",
+      "previousEndDate": null,
+      "lowestPriceInLast30DaysValue": null,
+      "lowestPriceInLast30DaysText": null,
+      "lowestPriceInLast30DaysEndDate": null,
+      "lowestPriceInLast30DaysPercentage": null,
+      "context": null,
+      "additionalContexts": [],
+      "start_utc": 1796112059.0,
+      "start_at": "2026-12-01T08:00:59Z"
+    },
+    "url": "https://www.asos.com/nike/nike-air-force-1-07-trainers-in-triple-white/prd/202389207",
+    "imageUrl": null,
+    "additionalImageUrls": [],
+    "images": [
+      {
+        "isPrimary": true,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "imageType": "Standard1",
+        "aiAssetType": null,
+        "url": "https://images.asos-media.com/products/nike-air-force-1-07-trainers-in-triple-white/202389207-1-triplewhite",
+        "productId": 202389207,
+        "alternateText": "Thumbnail 1 of 4",
+        "isVisible": true
+      },
+      {
+        "isPrimary": false,
+        "colour": "",
+        "colourWayId": null,
+        "imageType": "Standard2",
+        "aiAssetType": null,
+        "url": "https://images.asos-media.com/products/nike-air-force-1-07-trainers-in-triple-white/202389207-2",
+        "productId": 202389207,
+        "alternateText": "Thumbnail 2 of 4",
+        "isVisible": true
+      },
+      {
+        "isPrimary": false,
+        "colour": "",
+        "colourWayId": null,
+        "imageType": "Standard3",
+        "aiAssetType": null,
+        "url": "https://images.asos-media.com/products/nike-air-force-1-07-trainers-in-triple-white/202389207-3",
+        "productId": 202389207,
+        "alternateText": "Thumbnail 3 of 4",
+        "isVisible": true
+      },
+      {
+        "isPrimary": false,
+        "colour": "",
+        "colourWayId": null,
+        "imageType": "Standard4",
+        "aiAssetType": null,
+        "url": "https://images.asos-media.com/products/nike-air-force-1-07-trainers-in-triple-white/202389207-4",
+        "productId": 202389207,
+        "alternateText": "Thumbnail 4 of 4",
+        "isVisible": true
+      }
+    ],
+    "variants": [
+      {
+        "variantId": 202618554,
+        "id": 202618554,
+        "size": "UK 5.5",
+        "brandSize": "UK 5.5",
+        "sizeId": 432954,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "sku": "117693477",
+        "isAvailable": true,
+        "isInStock": true,
+        "isLowInStock": false,
+        "isRestockingSoon": false,
+        "price": {
+          "current": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "previous": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "rrp": {
+            "value": null,
+            "text": null,
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "currency": "GBP",
+          "isMarkedDown": false,
+          "isOutletPrice": false,
+          "discountPercentage": 0.0,
+          "xrp": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "startDateTime": "2026-12-01T08:00:59Z",
+          "previousEndDate": null,
+          "lowestPriceInLast30DaysValue": null,
+          "lowestPriceInLast30DaysText": null,
+          "lowestPriceInLast30DaysEndDate": null,
+          "lowestPriceInLast30DaysPercentage": null,
+          "context": null,
+          "additionalContexts": [],
+          "start_utc": 1796112059.0,
+          "start_at": "2026-12-01T08:00:59Z"
+        },
+        "hasIngredients": false,
+        "isPrimary": true,
+        "sizeOrder": 7,
+        "ean": "194500874886",
+        "stockLastUpdatedDate": "2026-10-21T09:13:46.443Z",
+        "warehouse": null,
+        "source": null,
+        "seller": null,
+        "showShippedByMessage": true,
+        "stockLastUpdated_utc": 1792574026.443,
+        "stockLastUpdated_at": "2026-10-21T09:13:46.443000Z"
+      },
+      {
+        "variantId": 203188552,
+        "id": 203188552,
+        "size": "UK 6",
+        "brandSize": "UK 6",
+        "sizeId": 387540,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "sku": "119991104",
+        "isAvailable": true,
+        "isInStock": true,
+        "isLowInStock": false,
+        "isRestockingSoon": false,
+        "price": {
+          "current": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "previous": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "rrp": {
+            "value": null,
+            "text": null,
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "currency": "GBP",
+          "isMarkedDown": false,
+          "isOutletPrice": false,
+          "discountPercentage": 0.0,
+          "xrp": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "startDateTime": "2026-12-01T08:00:59Z",
+          "previousEndDate": null,
+          "lowestPriceInLast30DaysValue": null,
+          "lowestPriceInLast30DaysText": null,
+          "lowestPriceInLast30DaysEndDate": null,
+          "lowestPriceInLast30DaysPercentage": null,
+          "context": null,
+          "additionalContexts": [],
+          "start_utc": 1796112059.0,
+          "start_at": "2026-12-01T08:00:59Z"
+        },
+        "hasIngredients": false,
+        "isPrimary": true,
+        "sizeOrder": 8,
+        "ean": "194500874893",
+        "stockLastUpdatedDate": "2026-08-06T14:32:08.785Z",
+        "warehouse": null,
+        "source": null,
+        "seller": null,
+        "showShippedByMessage": true,
+        "stockLastUpdated_utc": 1786026728.785,
+        "stockLastUpdated_at": "2026-08-06T14:32:08.785000Z"
+      },
+      {
+        "variantId": 207754270,
+        "id": 207754270,
+        "size": "UK 6 (EU 40)",
+        "brandSize": "UK 6 (EU 40)",
+        "sizeId": 837341,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "sku": "140888485",
+        "isAvailable": true,
+        "isInStock": true,
+        "isLowInStock": false,
+        "isRestockingSoon": false,
+        "price": {
+          "current": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "previous": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "rrp": {
+            "value": null,
+            "text": null,
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "currency": "GBP",
+          "isMarkedDown": false,
+          "isOutletPrice": false,
+          "discountPercentage": 0.0,
+          "xrp": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "startDateTime": "2026-12-01T08:00:59Z",
+          "previousEndDate": null,
+          "lowestPriceInLast30DaysValue": null,
+          "lowestPriceInLast30DaysText": null,
+          "lowestPriceInLast30DaysEndDate": null,
+          "lowestPriceInLast30DaysPercentage": null,
+          "context": null,
+          "additionalContexts": [],
+          "start_utc": 1796112059.0,
+          "start_at": "2026-12-01T08:00:59Z"
+        },
+        "hasIngredients": false,
+        "isPrimary": true,
+        "sizeOrder": 9,
+        "ean": "194500874909",
+        "stockLastUpdatedDate": "2026-08-06T14:39:39.348Z",
+        "warehouse": null,
+        "source": null,
+        "seller": null,
+        "showShippedByMessage": true,
+        "stockLastUpdated_utc": 1786027179.348,
+        "stockLastUpdated_at": "2026-08-06T14:39:39.348000Z"
+      },
+      {
+        "variantId": 203415765,
+        "id": 203415765,
+        "size": "UK 6.5",
+        "brandSize": "UK 6.5",
+        "sizeId": 426824,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "sku": "120828590",
+        "isAvailable": true,
+        "isInStock": true,
+        "isLowInStock": false,
+        "isRestockingSoon": false,
+        "price": {
+          "current": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "previous": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "rrp": {
+            "value": null,
+            "text": null,
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "currency": "GBP",
+          "isMarkedDown": false,
+          "isOutletPrice": false,
+          "discountPercentage": 0.0,
+          "xrp": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "startDateTime": "2026-12-01T08:00:59Z",
+          "previousEndDate": null,
+          "lowestPriceInLast30DaysValue": null,
+          "lowestPriceInLast30DaysText": null,
+          "lowestPriceInLast30DaysEndDate": null,
+          "lowestPriceInLast30DaysPercentage": null,
+          "context": null,
+          "additionalContexts": [],
+          "start_utc": 1796112059.0,
+          "start_at": "2026-12-01T08:00:59Z"
+        },
+        "hasIngredients": false,
+        "isPrimary": true,
+        "sizeOrder": 10,
+        "ean": "194500874916",
+        "stockLastUpdatedDate": "2026-11-12T06:57:22.583Z",
+        "warehouse": null,
+        "source": null,
+        "seller": null,
+        "showShippedByMessage": true,
+        "stockLastUpdated_utc": 1794466642.583,
+        "stockLastUpdated_at": "2026-11-12T06:57:22.583000Z"
+      },
+      {
+        "variantId": 203101652,
+        "id": 203101652,
+        "size": "UK 7",
+        "brandSize": "UK 7",
+        "sizeId": 387538,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "sku": "119608717",
+        "isAvailable": true,
+        "isInStock": true,
+        "isLowInStock": false,
+        "isRestockingSoon": false,
+        "price": {
+          "current": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "previous": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "rrp": {
+            "value": null,
+            "text": null,
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "currency": "GBP",
+          "isMarkedDown": false,
+          "isOutletPrice": false,
+          "discountPercentage": 0.0,
+          "xrp": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "startDateTime": "2026-12-01T08:00:59Z",
+          "previousEndDate": null,
+          "lowestPriceInLast30DaysValue": null,
+          "lowestPriceInLast30DaysText": null,
+          "lowestPriceInLast30DaysEndDate": null,
+          "lowestPriceInLast30DaysPercentage": null,
+          "context": null,
+          "additionalContexts": [],
+          "start_utc": 1796112059.0,
+          "start_at": "2026-12-01T08:00:59Z"
+        },
+        "hasIngredients": false,
+        "isPrimary": true,
+        "sizeOrder": 11,
+        "ean": "194500874923",
+        "stockLastUpdatedDate": "2026-11-30T16:15:46.212Z",
+        "warehouse": null,
+        "source": null,
+        "seller": null,
+        "showShippedByMessage": true,
+        "stockLastUpdated_utc": 1796055346.212,
+        "stockLastUpdated_at": "2026-11-30T16:15:46.212000Z"
+      },
+      {
+        "variantId": 203188553,
+        "id": 203188553,
+        "size": "UK 7.5",
+        "brandSize": "UK 7.5",
+        "sizeId": 387537,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "sku": "119991105",
+        "isAvailable": true,
+        "isInStock": true,
+        "isLowInStock": false,
+        "isRestockingSoon": false,
+        "price": {
+          "current": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "previous": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "rrp": {
+            "value": null,
+            "text": null,
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "currency": "GBP",
+          "isMarkedDown": false,
+          "isOutletPrice": false,
+          "discountPercentage": 0.0,
+          "xrp": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "startDateTime": "2026-12-01T08:00:59Z",
+          "previousEndDate": null,
+          "lowestPriceInLast30DaysValue": null,
+          "lowestPriceInLast30DaysText": null,
+          "lowestPriceInLast30DaysEndDate": null,
+          "lowestPriceInLast30DaysPercentage": null,
+          "context": null,
+          "additionalContexts": [],
+          "start_utc": 1796112059.0,
+          "start_at": "2026-12-01T08:00:59Z"
+        },
+        "hasIngredients": false,
+        "isPrimary": true,
+        "sizeOrder": 12,
+        "ean": "194500874930",
+        "stockLastUpdatedDate": "2026-11-28T20:33:22.548Z",
+        "warehouse": null,
+        "source": null,
+        "seller": null,
+        "showShippedByMessage": true,
+        "stockLastUpdated_utc": 1795898002.548,
+        "stockLastUpdated_at": "2026-11-28T20:33:22.548000Z"
+      },
+      {
+        "variantId": 202389227,
+        "id": 202389227,
+        "size": "UK 8",
+        "brandSize": "UK 8",
+        "sizeId": 387534,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "sku": "116555088",
+        "isAvailable": true,
+        "isInStock": true,
+        "isLowInStock": false,
+        "isRestockingSoon": false,
+        "price": {
+          "current": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "previous": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "rrp": {
+            "value": null,
+            "text": null,
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "currency": "GBP",
+          "isMarkedDown": false,
+          "isOutletPrice": false,
+          "discountPercentage": 0.0,
+          "xrp": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "startDateTime": "2026-12-01T08:00:59Z",
+          "previousEndDate": null,
+          "lowestPriceInLast30DaysValue": null,
+          "lowestPriceInLast30DaysText": null,
+          "lowestPriceInLast30DaysEndDate": null,
+          "lowestPriceInLast30DaysPercentage": null,
+          "context": null,
+          "additionalContexts": [],
+          "start_utc": 1796112059.0,
+          "start_at": "2026-12-01T08:00:59Z"
+        },
+        "hasIngredients": false,
+        "isPrimary": true,
+        "sizeOrder": 13,
+        "ean": "194500874947",
+        "stockLastUpdatedDate": "2026-11-07T00:41:35.174Z",
+        "warehouse": null,
+        "source": null,
+        "seller": null,
+        "showShippedByMessage": true,
+        "stockLastUpdated_utc": 1794012095.174,
+        "stockLastUpdated_at": "2026-11-07T00:41:35.174000Z"
+      },
+      {
+        "variantId": 203415768,
+        "id": 203415768,
+        "size": "UK 8.5",
+        "brandSize": "UK 8.5",
+        "sizeId": 387535,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "sku": "120828591",
+        "isAvailable": true,
+        "isInStock": true,
+        "isLowInStock": false,
+        "isRestockingSoon": false,
+        "price": {
+          "current": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "previous": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "rrp": {
+            "value": null,
+            "text": null,
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "currency": "GBP",
+          "isMarkedDown": false,
+          "isOutletPrice": false,
+          "discountPercentage": 0.0,
+          "xrp": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "startDateTime": "2026-12-01T08:00:59Z",
+          "previousEndDate": null,
+          "lowestPriceInLast30DaysValue": null,
+          "lowestPriceInLast30DaysText": null,
+          "lowestPriceInLast30DaysEndDate": null,
+          "lowestPriceInLast30DaysPercentage": null,
+          "context": null,
+          "additionalContexts": [],
+          "start_utc": 1796112059.0,
+          "start_at": "2026-12-01T08:00:59Z"
+        },
+        "hasIngredients": false,
+        "isPrimary": true,
+        "sizeOrder": 14,
+        "ean": "194500874954",
+        "stockLastUpdatedDate": "2026-11-28T19:52:10.433Z",
+        "warehouse": null,
+        "source": null,
+        "seller": null,
+        "showShippedByMessage": true,
+        "stockLastUpdated_utc": 1795895530.433,
+        "stockLastUpdated_at": "2026-11-28T19:52:10.433000Z"
+      },
+      {
+        "variantId": 202389213,
+        "id": 202389213,
+        "size": "UK 9",
+        "brandSize": "UK 9",
+        "sizeId": 387539,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "sku": "116555089",
+        "isAvailable": true,
+        "isInStock": true,
+        "isLowInStock": false,
+        "isRestockingSoon": false,
+        "price": {
+          "current": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "previous": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "rrp": {
+            "value": null,
+            "text": null,
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "currency": "GBP",
+          "isMarkedDown": false,
+          "isOutletPrice": false,
+          "discountPercentage": 0.0,
+          "xrp": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "startDateTime": "2026-12-01T08:00:59Z",
+          "previousEndDate": null,
+          "lowestPriceInLast30DaysValue": null,
+          "lowestPriceInLast30DaysText": null,
+          "lowestPriceInLast30DaysEndDate": null,
+          "lowestPriceInLast30DaysPercentage": null,
+          "context": null,
+          "additionalContexts": [],
+          "start_utc": 1796112059.0,
+          "start_at": "2026-12-01T08:00:59Z"
+        },
+        "hasIngredients": false,
+        "isPrimary": true,
+        "sizeOrder": 15,
+        "ean": "194500874961",
+        "stockLastUpdatedDate": "2026-11-06T11:12:21.946Z",
+        "warehouse": null,
+        "source": null,
+        "seller": null,
+        "showShippedByMessage": true,
+        "stockLastUpdated_utc": 1793963541.946,
+        "stockLastUpdated_at": "2026-11-06T11:12:21.946000Z"
+      },
+      {
+        "variantId": 202389219,
+        "id": 202389219,
+        "size": "UK 9.5",
+        "brandSize": "UK 9.5",
+        "sizeId": 387536,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "sku": "116555090",
+        "isAvailable": true,
+        "isInStock": true,
+        "isLowInStock": false,
+        "isRestockingSoon": false,
+        "price": {
+          "current": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "previous": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "rrp": {
+            "value": null,
+            "text": null,
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "currency": "GBP",
+          "isMarkedDown": false,
+          "isOutletPrice": false,
+          "discountPercentage": 0.0,
+          "xrp": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "startDateTime": "2026-12-01T08:00:59Z",
+          "previousEndDate": null,
+          "lowestPriceInLast30DaysValue": null,
+          "lowestPriceInLast30DaysText": null,
+          "lowestPriceInLast30DaysEndDate": null,
+          "lowestPriceInLast30DaysPercentage": null,
+          "context": null,
+          "additionalContexts": [],
+          "start_utc": 1796112059.0,
+          "start_at": "2026-12-01T08:00:59Z"
+        },
+        "hasIngredients": false,
+        "isPrimary": true,
+        "sizeOrder": 16,
+        "ean": "194500874978",
+        "stockLastUpdatedDate": "2026-11-18T15:39:27.669Z",
+        "warehouse": null,
+        "source": null,
+        "seller": null,
+        "showShippedByMessage": true,
+        "stockLastUpdated_utc": 1795016367.669,
+        "stockLastUpdated_at": "2026-11-18T15:39:27.669000Z"
+      },
+      {
+        "variantId": 202389218,
+        "id": 202389218,
+        "size": "UK 10",
+        "brandSize": "UK 10",
+        "sizeId": 387541,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "sku": "116555091",
+        "isAvailable": true,
+        "isInStock": true,
+        "isLowInStock": false,
+        "isRestockingSoon": false,
+        "price": {
+          "current": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "previous": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "rrp": {
+            "value": null,
+            "text": null,
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "currency": "GBP",
+          "isMarkedDown": false,
+          "isOutletPrice": false,
+          "discountPercentage": 0.0,
+          "xrp": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "startDateTime": "2026-12-01T08:00:59Z",
+          "previousEndDate": null,
+          "lowestPriceInLast30DaysValue": null,
+          "lowestPriceInLast30DaysText": null,
+          "lowestPriceInLast30DaysEndDate": null,
+          "lowestPriceInLast30DaysPercentage": null,
+          "context": null,
+          "additionalContexts": [],
+          "start_utc": 1796112059.0,
+          "start_at": "2026-12-01T08:00:59Z"
+        },
+        "hasIngredients": false,
+        "isPrimary": true,
+        "sizeOrder": 17,
+        "ean": "194500874985",
+        "stockLastUpdatedDate": "2026-08-06T14:44:11.958Z",
+        "warehouse": null,
+        "source": null,
+        "seller": null,
+        "showShippedByMessage": true,
+        "stockLastUpdated_utc": 1786027451.958,
+        "stockLastUpdated_at": "2026-08-06T14:44:11.958000Z"
+      },
+      {
+        "variantId": 203415767,
+        "id": 203415767,
+        "size": "UK 10.5",
+        "brandSize": "UK 10.5",
+        "sizeId": 432949,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "sku": "120828592",
+        "isAvailable": true,
+        "isInStock": true,
+        "isLowInStock": false,
+        "isRestockingSoon": false,
+        "price": {
+          "current": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "previous": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "rrp": {
+            "value": null,
+            "text": null,
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "currency": "GBP",
+          "isMarkedDown": false,
+          "isOutletPrice": false,
+          "discountPercentage": 0.0,
+          "xrp": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "startDateTime": "2026-12-01T08:00:59Z",
+          "previousEndDate": null,
+          "lowestPriceInLast30DaysValue": null,
+          "lowestPriceInLast30DaysText": null,
+          "lowestPriceInLast30DaysEndDate": null,
+          "lowestPriceInLast30DaysPercentage": null,
+          "context": null,
+          "additionalContexts": [],
+          "start_utc": 1796112059.0,
+          "start_at": "2026-12-01T08:00:59Z"
+        },
+        "hasIngredients": false,
+        "isPrimary": true,
+        "sizeOrder": 18,
+        "ean": "194500874992",
+        "stockLastUpdatedDate": "2026-10-21T21:42:57.985Z",
+        "warehouse": null,
+        "source": null,
+        "seller": null,
+        "showShippedByMessage": true,
+        "stockLastUpdated_utc": 1792618977.985,
+        "stockLastUpdated_at": "2026-10-21T21:42:57.985000Z"
+      },
+      {
+        "variantId": 202389220,
+        "id": 202389220,
+        "size": "UK 11",
+        "brandSize": "UK 11",
+        "sizeId": 387543,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "sku": "116555092",
+        "isAvailable": true,
+        "isInStock": true,
+        "isLowInStock": false,
+        "isRestockingSoon": false,
+        "price": {
+          "current": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "previous": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "rrp": {
+            "value": null,
+            "text": null,
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "currency": "GBP",
+          "isMarkedDown": false,
+          "isOutletPrice": false,
+          "discountPercentage": 0.0,
+          "xrp": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "startDateTime": "2026-12-01T08:00:59Z",
+          "previousEndDate": null,
+          "lowestPriceInLast30DaysValue": null,
+          "lowestPriceInLast30DaysText": null,
+          "lowestPriceInLast30DaysEndDate": null,
+          "lowestPriceInLast30DaysPercentage": null,
+          "context": null,
+          "additionalContexts": [],
+          "start_utc": 1796112059.0,
+          "start_at": "2026-12-01T08:00:59Z"
+        },
+        "hasIngredients": false,
+        "isPrimary": true,
+        "sizeOrder": 19,
+        "ean": "194500875005",
+        "stockLastUpdatedDate": "2026-08-06T14:42:15.763Z",
+        "warehouse": null,
+        "source": null,
+        "seller": null,
+        "showShippedByMessage": true,
+        "stockLastUpdated_utc": 1786027335.763,
+        "stockLastUpdated_at": "2026-08-06T14:42:15.763000Z"
+      },
+      {
+        "variantId": 203415766,
+        "id": 203415766,
+        "size": "UK 11.5",
+        "brandSize": "UK 11.5",
+        "sizeId": 432957,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "sku": "120828593",
+        "isAvailable": true,
+        "isInStock": true,
+        "isLowInStock": false,
+        "isRestockingSoon": false,
+        "price": {
+          "current": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "previous": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "rrp": {
+            "value": null,
+            "text": null,
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "currency": "GBP",
+          "isMarkedDown": false,
+          "isOutletPrice": false,
+          "discountPercentage": 0.0,
+          "xrp": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "startDateTime": "2026-12-01T08:00:59Z",
+          "previousEndDate": null,
+          "lowestPriceInLast30DaysValue": null,
+          "lowestPriceInLast30DaysText": null,
+          "lowestPriceInLast30DaysEndDate": null,
+          "lowestPriceInLast30DaysPercentage": null,
+          "context": null,
+          "additionalContexts": [],
+          "start_utc": 1796112059.0,
+          "start_at": "2026-12-01T08:00:59Z"
+        },
+        "hasIngredients": false,
+        "isPrimary": true,
+        "sizeOrder": 20,
+        "ean": "194500875012",
+        "stockLastUpdatedDate": "2026-11-22T22:43:30.477Z",
+        "warehouse": null,
+        "source": null,
+        "seller": null,
+        "showShippedByMessage": true,
+        "stockLastUpdated_utc": 1795387410.477,
+        "stockLastUpdated_at": "2026-11-22T22:43:30.477000Z"
+      },
+      {
+        "variantId": 202389216,
+        "id": 202389216,
+        "size": "UK 12",
+        "brandSize": "UK 12",
+        "sizeId": 387542,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "sku": "116555093",
+        "isAvailable": true,
+        "isInStock": true,
+        "isLowInStock": false,
+        "isRestockingSoon": false,
+        "price": {
+          "current": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "previous": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "rrp": {
+            "value": null,
+            "text": null,
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "currency": "GBP",
+          "isMarkedDown": false,
+          "isOutletPrice": false,
+          "discountPercentage": 0.0,
+          "xrp": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "startDateTime": "2026-12-01T08:00:59Z",
+          "previousEndDate": null,
+          "lowestPriceInLast30DaysValue": null,
+          "lowestPriceInLast30DaysText": null,
+          "lowestPriceInLast30DaysEndDate": null,
+          "lowestPriceInLast30DaysPercentage": null,
+          "context": null,
+          "additionalContexts": [],
+          "start_utc": 1796112059.0,
+          "start_at": "2026-12-01T08:00:59Z"
+        },
+        "hasIngredients": false,
+        "isPrimary": true,
+        "sizeOrder": 21,
+        "ean": "194500875029",
+        "stockLastUpdatedDate": "2026-10-12T19:53:45.325Z",
+        "warehouse": null,
+        "source": null,
+        "seller": null,
+        "showShippedByMessage": true,
+        "stockLastUpdated_utc": 1791834825.325,
+        "stockLastUpdated_at": "2026-10-12T19:53:45.325000Z"
+      },
+      {
+        "variantId": 203553289,
+        "id": 203553289,
+        "size": "UK 13",
+        "brandSize": "UK 13",
+        "sizeId": 432946,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "sku": "121399180",
+        "isAvailable": true,
+        "isInStock": true,
+        "isLowInStock": false,
+        "isRestockingSoon": false,
+        "price": {
+          "current": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "previous": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "rrp": {
+            "value": null,
+            "text": null,
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "currency": "GBP",
+          "isMarkedDown": false,
+          "isOutletPrice": false,
+          "discountPercentage": 0.0,
+          "xrp": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "startDateTime": "2026-12-01T08:00:59Z",
+          "previousEndDate": null,
+          "lowestPriceInLast30DaysValue": null,
+          "lowestPriceInLast30DaysText": null,
+          "lowestPriceInLast30DaysEndDate": null,
+          "lowestPriceInLast30DaysPercentage": null,
+          "context": null,
+          "additionalContexts": [],
+          "start_utc": 1796112059.0,
+          "start_at": "2026-12-01T08:00:59Z"
+        },
+        "hasIngredients": false,
+        "isPrimary": true,
+        "sizeOrder": 23,
+        "ean": "194500875036",
+        "stockLastUpdatedDate": "2026-12-01T01:57:41.485Z",
+        "warehouse": null,
+        "source": null,
+        "seller": null,
+        "showShippedByMessage": true,
+        "stockLastUpdated_utc": 1796090261.485,
+        "stockLastUpdated_at": "2026-12-01T01:57:41.485000Z"
+      },
+      {
+        "variantId": 203807150,
+        "id": 203807150,
+        "size": "UK 14",
+        "brandSize": "UK 14",
+        "sizeId": 432948,
+        "colour": "TRIPLE WHITE",
+        "colourWayId": 202389212,
+        "sku": "122960190",
+        "isAvailable": true,
+        "isInStock": true,
+        "isLowInStock": false,
+        "isRestockingSoon": false,
+        "price": {
+          "current": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "previous": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "rrp": {
+            "value": null,
+            "text": null,
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "currency": "GBP",
+          "isMarkedDown": false,
+          "isOutletPrice": false,
+          "discountPercentage": 0.0,
+          "xrp": {
+            "value": 109.99,
+            "text": "£109.99",
+            "versionId": "REGP0000020002000000035521228",
+            "conversionId": "0"
+          },
+          "startDateTime": "2026-12-01T08:00:59Z",
+          "previousEndDate": null,
+          "lowestPriceInLast30DaysValue": null,
+          "lowestPriceInLast30DaysText": null,
+          "lowestPriceInLast30DaysEndDate": null,
+          "lowestPriceInLast30DaysPercentage": null,
+          "context": null,
+          "additionalContexts": [],
+          "start_utc": 1796112059.0,
+          "start_at": "2026-12-01T08:00:59Z"
+        },
+        "hasIngredients": false,
+        "isPrimary": true,
+        "sizeOrder": 24,
+        "ean": "194500875043",
+        "stockLastUpdatedDate": "2026-11-18T15:39:28.508Z",
+        "warehouse": "FC04",
+        "source": {
+          "id": "ASOSEU",
+          "description": "ASOS EU"
+        },
+        "seller": null,
+        "showShippedByMessage": true,
+        "stockLastUpdated_utc": 1795016368.508,
+        "stockLastUpdated_at": "2026-11-18T15:39:28.508000Z"
+      }
+    ],
+    "isSellingFast": null,
+    "isRestockingSoon": null,
+    "isInStock": true,
+    "gender": "Men",
+    "description": {
+      "productDescriptionVisible": true,
+      "productDescription": "<a href=\"https://www.asos.com/men/shoes-boots-trainers/trainers/cat/?cid=5775\"><strong>Trainers</strong></a> by <a href=\"https://www.asos.com/men/a-to-z-of-brands/nike/cat/?cid=4766\"><strong>Nike</strong></a><br><ul><li>Made for unboxing</li><li>Low-profile design</li><li>Lace-up fastening</li><li>Padded tongue and cuff</li><li>Signature Nike branding</li><li>Perforated for ventilation</li><li>Foam midsole with Air cushioning</li><li>Durable rubber outsole</li><li>Concentric grip tread</li><li>Supplier reference: CW2288-111</li></ul>",
+      "brandDescriptionVisible": true,
+      "brandDescription": "Innovative sportswear? Check. Streetwear? Check. If it wasn’t *super* obvious yet, we’re talking about <a href=\"https://www.asos.com/men/a-to-z-of-brands/nike/cat/?cid=4766\"><strong>Nike</strong></a>. With the best-selling trainers in the game, scroll our Nike at ASOS edit to score everything from Air Force 1s and Air Max 90s to Blazers (now we’re cooking). Searching for techy T-shirts and joggers that’ll support your workout? Browse Nike Training, Nike Running and Nike Football for clothes and sports accessories – think: arm bands and fitness aids. If hoops are more your thing, look to Nike Basketball and rep your fave team in pieces that combine the vibe of basketball street style and the NBA.",
+      "moreInfoVisible": false,
+      "badges": [],
+      "sizeAndFitVisible": false,
+      "sizeAndFit": "",
+      "careInfoVisible": true,
+      "careInfo": "Wipe clean with a damp cloth or sponge",
+      "aboutMeVisible": true,
+      "aboutMe": "Smooth leather upper<br><br>Main: 80% Polyester, 20% Elastane, Sole: 100% Rubber, Upper: 100% Real leather."
+    },
+    "ratings": {
+      "displayRatingsSection": true,
+      "totalReviewCount": 673,
+      "averageOverallRating": 4.4,
+      "averageOverallStarRating": 4.5,
+      "ratingDistribution": [
+        {
+          "ratingsValue": 5,
+          "count": 512
+        },
+        {
+          "ratingsValue": 1,
+          "count": 63
+        },
+        {
+          "ratingsValue": 4,
+          "count": 56
+        },
+        {
+          "ratingsValue": 3,
+          "count": 24
+        },
+        {
+          "ratingsValue": 2,
+          "count": 18
+        }
+      ],
+      "mostRecent": {
+        "id": "205689164",
+        "rating": 4,
+        "title": "Nice looking shoe, comfortable, toe box runs small",
+        "reviewText": "The Air Force 1 is a solid color shoe that was comfortable for my husband to wear. He said it felt fine wearing it around. His only complaint was the toe box was more narrow, which squeezed his toes slightly. He said he would go up half a size next time and see if that would feel better. The length of the shoe was right, just the width that was a problem. The comfort of the padding was spot on however, and he did appreciate the way it felt walking in them. They were comfortable and he had no complaints about that. He did say he prefers a tennis shoe that isn't one solid color, but that's personal preference and has no bearing on the shoe's quality.",
+        "contentLocale": "en_US",
+        "translationEnabled": true,
+        "submissionRecency": "5 years ago",
+        "syndicationSource": {
+          "name": "Nike",
+          "logoImageUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXR0cmlidXRpb25sb2dvMg/0d15984f-2a9e-483a-a644-5f44404db9a5",
+          "contentLink": "https://www.nike.com/gb/t/air-force-1-07-mens-shoes-n8juM1H2/CW2288-111?nikemt=true"
+        },
+        "badgesOrder": [
+          "incentivizedReview"
+        ],
+        "badges": {
+          "incentivizedReview": {
+            "id": "incentivizedReview",
+            "contentType": "REVIEW"
+          }
+        },
+        "dateOfUserExperience": "2021-03-07",
+        "dateOfUserExperienceLabel": "Review submitted on",
+        "photos": [
+          {
+            "thumbnailUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/1b9b4025-9202-5f00-b71b-23291a759812",
+            "fullSizeUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/413764af-e0f9-5057-b3b0-f9f9ed87952e"
+          }
+        ],
+        "dateOfUserExperience_utc": 1615075200.0,
+        "dateOfUserExperience_at": "2021-03-07T00:00:00Z"
+      },
+      "lastThree": [
+        {
+          "id": "205689164",
+          "rating": 4,
+          "title": "Nice looking shoe, comfortable, toe box runs small",
+          "reviewText": "The Air Force 1 is a solid color shoe that was comfortable for my husband to wear. He said it felt fine wearing it around. His only complaint was the toe box was more narrow, which squeezed his toes slightly. He said he would go up half a size next time and see if that would feel better. The length of the shoe was right, just the width that was a problem. The comfort of the padding was spot on however, and he did appreciate the way it felt walking in them. They were comfortable and he had no complaints about that. He did say he prefers a tennis shoe that isn't one solid color, but that's personal preference and has no bearing on the shoe's quality.",
+          "contentLocale": "en_US",
+          "translationEnabled": true,
+          "submissionRecency": "5 years ago",
+          "syndicationSource": {
+            "name": "Nike",
+            "logoImageUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXR0cmlidXRpb25sb2dvMg/0d15984f-2a9e-483a-a644-5f44404db9a5",
+            "contentLink": "https://www.nike.com/gb/t/air-force-1-07-mens-shoes-n8juM1H2/CW2288-111?nikemt=true"
+          },
+          "badgesOrder": [
+            "incentivizedReview"
+          ],
+          "badges": {
+            "incentivizedReview": {
+              "id": "incentivizedReview",
+              "contentType": "REVIEW"
+            }
+          },
+          "dateOfUserExperience": "2021-03-07",
+          "dateOfUserExperienceLabel": "Review submitted on",
+          "photos": [
+            {
+              "thumbnailUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/1b9b4025-9202-5f00-b71b-23291a759812",
+              "fullSizeUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/413764af-e0f9-5057-b3b0-f9f9ed87952e"
+            }
+          ],
+          "dateOfUserExperience_utc": 1615075200.0,
+          "dateOfUserExperience_at": "2021-03-07T00:00:00Z"
+        },
+        {
+          "id": "249939270",
+          "rating": 1,
+          "title": "This is misleading; they are only partially made of leather.",
+          "reviewText": "Hello. Why are you, Nike, misleading people? In the description of the Nike Air Force 1 White Black sneakers it says they are made of leather, but in reality the part over the toes has an insert that is not leather, it is made of faux leather. And the side panels are also not leather. The area between the front and the back part is not leather either. Why are you misleading people?\nI bought these sneakers expecting them to be fully leather so they would be durable, but no — it is synthetic material that will wear out soon. Nike, why are you misleading people? If you had stated that these parts are not leather, I would not have made the purchase and wasted my time.\nWhy?",
+          "contentLocale": "en_GB",
+          "translationEnabled": true,
+          "submissionRecency": "7 months ago",
+          "syndicationSource": {
+            "name": "Nike",
+            "logoImageUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXR0cmlidXRpb25sb2dvMg/0d15984f-2a9e-483a-a644-5f44404db9a5",
+            "contentLink": "https://www.nike.com/gb/t/air-force-1-07-mens-shoe-n8juM1H2/CT2302-100?nikemt=true"
+          },
+          "badgesOrder": [],
+          "badges": {},
+          "dateOfUserExperience": "2026-04-24",
+          "dateOfUserExperienceLabel": "Review submitted on",
+          "photos": [
+            {
+              "thumbnailUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/e6013089-ba52-59ec-842a-9d185ed54933",
+              "fullSizeUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/afdedd12-1c9d-5a20-9537-5cd2dc670d91"
+            }
+          ],
+          "dateOfUserExperience_utc": 1776988800.0,
+          "dateOfUserExperience_at": "2026-04-24T00:00:00Z"
+        },
+        {
+          "id": "244670945",
+          "rating": 5,
+          "title": "A Nike Classic Made Better",
+          "reviewText": "Overall: One of the most iconic and classic silhouettes but a modern update for all day wear comfort. \n\nDesign: Between Air Force 1’s and Jordan’s, there isn’t a more iconic and classic silhouette in the shoe game. Love the look and design. The monochromatic college grey colorway is neutral show stopper than can be worn with anything.  \n\nComfort: A big time upgrade for me. The sole and cushion feel oh so good for all day wear. I love how Nike is taking advantage of new technology for a more comfortable feel.\n\nDurability: While I’ve only had these for a couple of weeks, the shoe seems durable. I also wore them outside all day and gave it a wipe down and it looks good as new.",
+          "contentLocale": "en_US",
+          "translationEnabled": true,
+          "submissionRecency": "1 year ago",
+          "syndicationSource": {
+            "name": "Nike",
+            "logoImageUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXR0cmlidXRpb25sb2dvMg/0d15984f-2a9e-483a-a644-5f44404db9a5",
+            "contentLink": "https://www.nike.com/gb/t/air-force-1-07-mens-shoes-n8juM1H2/IH1698-003?nikemt=true"
+          },
+          "badgesOrder": [
+            "incentivizedReview"
+          ],
+          "badges": {
+            "incentivizedReview": {
+              "id": "incentivizedReview",
+              "contentType": "REVIEW"
+            }
+          },
+          "dateOfUserExperience": "2025-09-15",
+          "dateOfUserExperienceLabel": "Review submitted on",
+          "photos": [
+            {
+              "thumbnailUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/ba3e3ba4-e9a0-57c7-b59f-69035c4f4b56",
+              "fullSizeUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/737f6179-2c62-5663-81a6-1fa3ef70eebf"
+            }
+          ],
+          "dateOfUserExperience_utc": 1757894400.0,
+          "dateOfUserExperience_at": "2025-09-15T00:00:00Z"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "205689164",
+          "rating": 4,
+          "title": "Nice looking shoe, comfortable, toe box runs small",
+          "reviewText": "The Air Force 1 is a solid color shoe that was comfortable for my husband to wear. He said it felt fine wearing it around. His only complaint was the toe box was more narrow, which squeezed his toes slightly. He said he would go up half a size next time and see if that would feel better. The length of the shoe was right, just the width that was a problem. The comfort of the padding was spot on however, and he did appreciate the way it felt walking in them. They were comfortable and he had no complaints about that. He did say he prefers a tennis shoe that isn't one solid color, but that's personal preference and has no bearing on the shoe's quality.",
+          "contentLocale": "en_US",
+          "translationEnabled": true,
+          "submissionRecency": "5 years ago",
+          "syndicationSource": {
+            "name": "Nike",
+            "logoImageUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXR0cmlidXRpb25sb2dvMg/0d15984f-2a9e-483a-a644-5f44404db9a5",
+            "contentLink": "https://www.nike.com/gb/t/air-force-1-07-mens-shoes-n8juM1H2/CW2288-111?nikemt=true"
+          },
+          "badgesOrder": [
+            "incentivizedReview"
+          ],
+          "badges": {
+            "incentivizedReview": {
+              "id": "incentivizedReview",
+              "contentType": "REVIEW"
+            }
+          },
+          "dateOfUserExperience": "2021-03-07",
+          "dateOfUserExperienceLabel": "Review submitted on",
+          "photos": [
+            {
+              "thumbnailUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/1b9b4025-9202-5f00-b71b-23291a759812",
+              "fullSizeUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/413764af-e0f9-5057-b3b0-f9f9ed87952e"
+            }
+          ],
+          "dateOfUserExperience_utc": 1615075200.0,
+          "dateOfUserExperience_at": "2021-03-07T00:00:00Z"
+        },
+        {
+          "id": "249939270",
+          "rating": 1,
+          "title": "This is misleading; they are only partially made of leather.",
+          "reviewText": "Hello. Why are you, Nike, misleading people? In the description of the Nike Air Force 1 White Black sneakers it says they are made of leather, but in reality the part over the toes has an insert that is not leather, it is made of faux leather. And the side panels are also not leather. The area between the front and the back part is not leather either. Why are you misleading people?\nI bought these sneakers expecting them to be fully leather so they would be durable, but no — it is synthetic material that will wear out soon. Nike, why are you misleading people? If you had stated that these parts are not leather, I would not have made the purchase and wasted my time.\nWhy?",
+          "contentLocale": "en_GB",
+          "translationEnabled": true,
+          "submissionRecency": "7 months ago",
+          "syndicationSource": {
+            "name": "Nike",
+            "logoImageUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXR0cmlidXRpb25sb2dvMg/0d15984f-2a9e-483a-a644-5f44404db9a5",
+            "contentLink": "https://www.nike.com/gb/t/air-force-1-07-mens-shoe-n8juM1H2/CT2302-100?nikemt=true"
+          },
+          "badgesOrder": [],
+          "badges": {},
+          "dateOfUserExperience": "2026-04-24",
+          "dateOfUserExperienceLabel": "Review submitted on",
+          "photos": [
+            {
+              "thumbnailUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/e6013089-ba52-59ec-842a-9d185ed54933",
+              "fullSizeUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/afdedd12-1c9d-5a20-9537-5cd2dc670d91"
+            }
+          ],
+          "dateOfUserExperience_utc": 1776988800.0,
+          "dateOfUserExperience_at": "2026-04-24T00:00:00Z"
+        },
+        {
+          "id": "244670945",
+          "rating": 5,
+          "title": "A Nike Classic Made Better",
+          "reviewText": "Overall: One of the most iconic and classic silhouettes but a modern update for all day wear comfort. \n\nDesign: Between Air Force 1’s and Jordan’s, there isn’t a more iconic and classic silhouette in the shoe game. Love the look and design. The monochromatic college grey colorway is neutral show stopper than can be worn with anything.  \n\nComfort: A big time upgrade for me. The sole and cushion feel oh so good for all day wear. I love how Nike is taking advantage of new technology for a more comfortable feel.\n\nDurability: While I’ve only had these for a couple of weeks, the shoe seems durable. I also wore them outside all day and gave it a wipe down and it looks good as new.",
+          "contentLocale": "en_US",
+          "translationEnabled": true,
+          "submissionRecency": "1 year ago",
+          "syndicationSource": {
+            "name": "Nike",
+            "logoImageUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXR0cmlidXRpb25sb2dvMg/0d15984f-2a9e-483a-a644-5f44404db9a5",
+            "contentLink": "https://www.nike.com/gb/t/air-force-1-07-mens-shoes-n8juM1H2/IH1698-003?nikemt=true"
+          },
+          "badgesOrder": [
+            "incentivizedReview"
+          ],
+          "badges": {
+            "incentivizedReview": {
+              "id": "incentivizedReview",
+              "contentType": "REVIEW"
+            }
+          },
+          "dateOfUserExperience": "2025-09-15",
+          "dateOfUserExperienceLabel": "Review submitted on",
+          "photos": [
+            {
+              "thumbnailUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/ba3e3ba4-e9a0-57c7-b59f-69035c4f4b56",
+              "fullSizeUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/737f6179-2c62-5663-81a6-1fa3ef70eebf"
+            }
+          ],
+          "dateOfUserExperience_utc": 1757894400.0,
+          "dateOfUserExperience_at": "2025-09-15T00:00:00Z"
+        },
+        {
+          "id": "205656839",
+          "rating": 4,
+          "title": "Black Forces",
+          "reviewText": "All black AF1s are one of the all time classic kicks. I like the new metal emblem on the laces that I don’t remember from before. Helps give a subtle piece to stand out against the all black shoe. The comfort remains great, especially the padding around the top where it hits the ankle. Just got these, but they feel as quality and as durable as they were back 15 years ago. A little heavy, but if you want a solid feeling shoe, then it’s perfect\n\nIf you’re looking for all black shoes, you won’t go wrong with the look, style, comfort and durability of the all black Forces. A classic that still looks great today",
+          "contentLocale": "en_US",
+          "translationEnabled": true,
+          "submissionRecency": "5 years ago",
+          "syndicationSource": {
+            "name": "Nike",
+            "logoImageUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXR0cmlidXRpb25sb2dvMg/0d15984f-2a9e-483a-a644-5f44404db9a5",
+            "contentLink": "https://www.nike.com/gb/t/air-force-1-07-mens-shoes-n8juM1H2/CW2288-111?nikemt=true"
+          },
+          "badgesOrder": [
+            "incentivizedReview"
+          ],
+          "badges": {
+            "incentivizedReview": {
+              "id": "incentivizedReview",
+              "contentType": "REVIEW"
+            }
+          },
+          "dateOfUserExperience": "2021-03-06",
+          "dateOfUserExperienceLabel": "Review submitted on",
+          "photos": [
+            {
+              "thumbnailUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/cc0a92dd-309b-55df-829e-47aad0273d17",
+              "fullSizeUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/d2c37309-2ff2-5710-b529-28d641d1b398"
+            }
+          ],
+          "dateOfUserExperience_utc": 1614988800.0,
+          "dateOfUserExperience_at": "2021-03-06T00:00:00Z"
+        },
+        {
+          "id": "244695983",
+          "rating": 5,
+          "title": "Air Force 1 ‘07",
+          "reviewText": "Personally is one of the best models created , is perfect for the feet , great shape , super comfortable and looks greats with everything… no matter the color , is always good . The material makes it more interesting and unique, just because the quality it gives you the confidence that you need to know that you can wear it everyday , without having to think about damage. It also come with the right size , at the right time . You just need to enjoy it , and me as a professional soccer athlete is a priority to have this comfortable experience because it helps me after every game to wear them and feel like i’m been taking care because all those characteristic that makes this model so awesome.",
+          "contentLocale": "en_US",
+          "translationEnabled": true,
+          "submissionRecency": "1 year ago",
+          "syndicationSource": {
+            "name": "Nike",
+            "logoImageUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXR0cmlidXRpb25sb2dvMg/0d15984f-2a9e-483a-a644-5f44404db9a5",
+            "contentLink": "https://www.nike.com/gb/t/air-force-1-07-mens-shoes-n8juM1H2/IH1698-003?nikemt=true"
+          },
+          "badgesOrder": [
+            "incentivizedReview"
+          ],
+          "badges": {
+            "incentivizedReview": {
+              "id": "incentivizedReview",
+              "contentType": "REVIEW"
+            }
+          },
+          "dateOfUserExperience": "2025-09-16",
+          "dateOfUserExperienceLabel": "Review submitted on",
+          "photos": [
+            {
+              "thumbnailUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/337d3e93-8048-52d5-92be-50d8cd2392ff",
+              "fullSizeUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/11efe3fd-fbdb-5f6c-ab55-2a37b4897d21"
+            }
+          ],
+          "dateOfUserExperience_utc": 1757980800.0,
+          "dateOfUserExperience_at": "2025-09-16T00:00:00Z"
+        },
+        {
+          "id": "227868858",
+          "rating": 1,
+          "title": "Comfortable, but low quality",
+          "reviewText": "I bought these shoes in October 2022, and while still comfortable and originally stylish, they have completely fallen apart along every possible seam. I have only ever hand washed them with a bit of water and a cloth after most uses to remove any light dirt to keep them clean. However on both shoes the leather has come away from the sole at the front of the shoe, the stitching holding the lace holes to the shoe has completely torn away, and the rounded top stitching at the front tip of the shoe had also ripped open. \n\nReally poorly made, bad quality stitching. Disappointing",
+          "contentLocale": "en_GB",
+          "translationEnabled": true,
+          "submissionRecency": "3 years ago",
+          "syndicationSource": {
+            "name": "Nike",
+            "logoImageUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXR0cmlidXRpb25sb2dvMg/0d15984f-2a9e-483a-a644-5f44404db9a5",
+            "contentLink": "https://www.nike.com/gb/t/air-force-1-07-mens-shoes-n8juM1H2/CW2288-111?nikemt=true"
+          },
+          "badgesOrder": [],
+          "badges": {},
+          "dateOfUserExperience": "2023-08-28",
+          "dateOfUserExperienceLabel": "Review submitted on",
+          "photos": [
+            {
+              "thumbnailUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/ab9089f0-b695-58c1-bc1c-2d5af54f3598",
+              "fullSizeUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/75443652-54a1-5d68-b7bf-83615a812ba3"
+            }
+          ],
+          "dateOfUserExperience_utc": 1693180800.0,
+          "dateOfUserExperience_at": "2023-08-28T00:00:00Z"
+        },
+        {
+          "id": "205967463",
+          "rating": 4,
+          "title": "A Classic Just Like I Remember",
+          "reviewText": "I had a pair of AF1's back in mid-2000's and loved them but eventually wore them out and moved to a few different pairs of trainers. Getting a pair brought back all the memories of the late teenage years while still being stylish (or retro enough) to wear out on a frequent basis again. Though I've had to trade in my trainers for slacks and dress shoes - I still like to unwind in something more comfortable and these hit the spot.\n\nWhile they are comfortable they are for narrow feet - so my wide foot can feel a little cramped at times, also be sure to order a half size larger, it may just be me, but I remember the shows fitting a little less snug a decade ago. Still a great shoe and a perfect update to a classic.",
+          "contentLocale": "en_US",
+          "translationEnabled": true,
+          "submissionRecency": "5 years ago",
+          "syndicationSource": {
+            "name": "Nike",
+            "logoImageUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXR0cmlidXRpb25sb2dvMg/0d15984f-2a9e-483a-a644-5f44404db9a5",
+            "contentLink": "https://www.nike.com/gb/t/air-force-1-07-mens-shoes-n8juM1H2/CW2288-111?nikemt=true"
+          },
+          "badgesOrder": [
+            "incentivizedReview"
+          ],
+          "badges": {
+            "incentivizedReview": {
+              "id": "incentivizedReview",
+              "contentType": "REVIEW"
+            }
+          },
+          "dateOfUserExperience": "2021-03-17",
+          "dateOfUserExperienceLabel": "Review submitted on",
+          "photos": [
+            {
+              "thumbnailUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/95baa1ed-cd41-5ec9-ac68-aec180d16fbd",
+              "fullSizeUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/c898df51-9325-50a3-8907-0aac001fd1ba"
+            }
+          ],
+          "dateOfUserExperience_utc": 1615939200.0,
+          "dateOfUserExperience_at": "2021-03-17T00:00:00Z"
+        },
+        {
+          "id": "205715058",
+          "rating": 5,
+          "title": "Timeless design & all-day comfort",
+          "reviewText": "My husband is a Nike fanatic and absolutely loves these Air Force 1s! They are a classic design that won’t ever go out of style. He likes that the black-on-black goes with everything (athletic wear or jeans!) and it hides blemishes really well (so he isn’t constantly afraid of getting them dirty!)\n\nHe is a big fan of the cushion in the heel that this shoe provides. The sole did feel a bit rigid/stiff at first, but after wearing them around for a bit they broke in and were super comfortable.\n\nHe says they fit true-to-size and he would definitely recommend them to friends!",
+          "contentLocale": "en_US",
+          "translationEnabled": true,
+          "submissionRecency": "5 years ago",
+          "syndicationSource": {
+            "name": "Nike",
+            "logoImageUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXR0cmlidXRpb25sb2dvMg/0d15984f-2a9e-483a-a644-5f44404db9a5",
+            "contentLink": "https://www.nike.com/gb/t/air-force-1-07-mens-shoes-n8juM1H2/CW2288-111?nikemt=true"
+          },
+          "badgesOrder": [
+            "incentivizedReview"
+          ],
+          "badges": {
+            "incentivizedReview": {
+              "id": "incentivizedReview",
+              "contentType": "REVIEW"
+            }
+          },
+          "dateOfUserExperience": "2021-03-08",
+          "dateOfUserExperienceLabel": "Review submitted on",
+          "photos": [
+            {
+              "thumbnailUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/bba08193-74ad-5bc1-ab8a-f995a85a6668",
+              "fullSizeUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86bmlrZS10dXJudG8/008bbea2-a115-5543-901f-e811525fd50a"
+            }
+          ],
+          "dateOfUserExperience_utc": 1615161600.0,
+          "dateOfUserExperience_at": "2021-03-08T00:00:00Z"
+        },
+        {
+          "id": "1196874197",
+          "rating": 1,
+          "title": "Marked trainers",
+          "reviewText": "Trainers arrived with a green mark on them which won’t come out.",
+          "contentLocale": "en_GB",
+          "translationEnabled": true,
+          "submissionRecency": "1 year ago",
+          "syndicationSource": null,
+          "badgesOrder": [
+            "verifiedPurchaser"
+          ],
+          "badges": {
+            "verifiedPurchaser": {
+              "id": "verifiedPurchaser",
+              "contentType": "REVIEW"
+            }
+          },
+          "dateOfUserExperience": "2025-07-03",
+          "dateOfUserExperienceLabel": "Item received on",
+          "photos": [
+            {
+              "thumbnailUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXNvcw/afdf3855-5c9e-582f-a5b1-8ee63afb9233",
+              "fullSizeUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXNvcw/c0ace5ce-89a8-5518-b847-68eabd8ddc8f"
+            },
+            {
+              "thumbnailUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXNvcw/2b1d606c-7be0-5707-baa4-f625e9e8e9cc",
+              "fullSizeUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXNvcw/2f63e087-edfb-5e52-b79e-f478d36b9097"
+            }
+          ],
+          "dateOfUserExperience_utc": 1751500800.0,
+          "dateOfUserExperience_at": "2025-07-03T00:00:00Z"
+        },
+        {
+          "id": "1182421277",
+          "rating": 1,
+          "title": "Scammed",
+          "reviewText": "Got scammed out of my money and received some worn running shoes",
+          "contentLocale": "en_GB",
+          "translationEnabled": true,
+          "submissionRecency": "1 year ago",
+          "syndicationSource": null,
+          "badgesOrder": [],
+          "badges": {},
+          "dateOfUserExperience": "2025-03-10",
+          "dateOfUserExperienceLabel": "Item received on",
+          "photos": [
+            {
+              "thumbnailUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXNvcw/fb8811cb-946e-5ec2-9a84-0513e05110d5",
+              "fullSizeUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXNvcw/e2770f4a-a5e5-5999-9c5f-58900f1c5c63"
+            },
+            {
+              "thumbnailUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXNvcw/76c9737d-8cb9-594c-a1eb-99428e7f42b8",
+              "fullSizeUrl": "https://photos-eu.bazaarvoice.com/photo/2/cGhvdG86YXNvcw/f9fb0b70-70e2-5eaf-b0b8-db3db8aead87"
+            }
+          ],
+          "dateOfUserExperience_utc": 1741564800.0,
+          "dateOfUserExperience_at": "2025-03-10T00:00:00Z"
+        }
+      ],
+      "subRatings": [
+        {
+          "id": "Size",
+          "label": "Size",
+          "minLabel": "Runs Small",
+          "maxLabel": "Runs Large",
+          "percentage": 52
+        },
+        {
+          "id": "Comfort_1",
+          "label": "Comfort",
+          "minLabel": "Uncomfortable",
+          "maxLabel": "Comfortable",
+          "percentage": 77
+        },
+        {
+          "id": "Quality_1",
+          "label": "Quality",
+          "minLabel": "Poor",
+          "maxLabel": "Great",
+          "percentage": 78
+        }
+      ],
+      "reviewsSummary": {
+        "summary": "Customers overwhelmingly praise these sneakers for their timeless, iconic design and versatility, with most describing them as a wardrobe essential that pairs with any outfit. Many highlight genuine comfort and true-to-size fit, though some note the shoes run slightly large with potential heel slippage. While most customers rate comfort highly, several report durability concerns with recent pairs showing sole wear and creasing faster than older versions. Despite these minor drawbacks, the vast majority consider them a worthwhile classic investment.",
+        "disclaimer": "AI-generated from customer ratings & reviews, and may include incentivized reviews."
+      }
+    },
+    "breadcrumbs": [
+      {
+        "Label": "Home",
+        "Url": "https://www.asos.com/?hrd=1",
+        "id": -1
+      },
+      {
+        "Label": "Men",
+        "Url": "https://www.asos.com/men/",
+        "id": 1001
+      },
+      {
+        "Label": "Shoes, Boots & Trainers",
+        "Url": "https://www.asos.com/men/shoes-boots-trainers/cat/?cid=4209",
+        "id": 4209
+      },
+      {
+        "Label": "Nike Air Force 1 '07 trainers in triple white "
+      }
+    ],
+    "isNoSize": false,
+    "isOneSize": false,
+    "isDiscontinued": false,
+    "pdpLayout": "Footwear",
+    "hasVariantsWithProp65Risk": true,
+    "productType": {
+      "id": 8606,
+      "name": "Trainers"
+    },
+    "totalNumberOfColours": 1,
+    "media": {
+      "catwalkUrl": null
+    },
+    "sizeGuideVisible": true,
+    "sizeGuide": "https://www.asos.com/web/pages/size-guides/index.html?sizeSchema=UK&data=https://www.asos.com/api/sizing/sizeapi/v1/SizeGuide/5218%3flanguage%3den-GB",
+    "shippingRestrictions": {
+      "shippingRestrictionsLabel": "This product has shipping restrictions.",
+      "shippingRestrictionsVisible": true,
+      "shippingRestrictionsIncludedCountries": [
+        "AD",
+        "AT",
+        "BE",
+        "BG",
+        "CH",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IL",
+        "IS",
+        "IT",
+        "LI",
+        "LT",
+        "LU",
+        "LV",
+        "MC",
+        "MD",
+        "MT",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SI",
+        "SK"
+      ]
+    },
+    "plpIds": [
+      {
+        "id": 4209,
+        "type": "SEO"
+      },
+      {
+        "id": 5775,
+        "type": "Standard"
+      },
+      {
+        "id": 13498,
+        "type": "Standard"
+      },
+      {
+        "id": 13512,
+        "type": "Standard"
+      },
+      {
+        "id": 15404,
+        "type": "Standard"
+      },
+      {
+        "id": 15411,
+        "type": "Standard"
+      },
+      {
+        "id": 15418,
+        "type": "Standard"
+      },
+      {
+        "id": 15999,
+        "type": "Standard"
+      },
+      {
+        "id": 16675,
+        "type": "Standard"
+      },
+      {
+        "id": 16678,
+        "type": "Standard"
+      },
+      {
+        "id": 16687,
+        "type": "Standard"
+      },
+      {
+        "id": 16693,
+        "type": "Standard"
+      },
+      {
+        "id": 16772,
+        "type": "Standard"
+      },
+      {
+        "id": 18969,
+        "type": "Standard"
+      },
+      {
+        "id": 21119,
+        "type": "Standard"
+      },
+      {
+        "id": 21120,
+        "type": "Standard"
+      },
+      {
+        "id": 21121,
+        "type": "Standard"
+      },
+      {
+        "id": 21181,
+        "type": "Brand"
+      },
+      {
+        "id": 26090,
+        "type": "Standard"
+      },
+      {
+        "id": 28289,
+        "type": "Standard"
+      },
+      {
+        "id": 28523,
+        "type": "Standard"
+      },
+      {
+        "id": 28641,
+        "type": "Standard"
+      },
+      {
+        "id": 28646,
+        "type": "Standard"
+      },
+      {
+        "id": 29856,
+        "type": "Standard"
+      },
+      {
+        "id": 50055,
+        "type": "Standard"
+      },
+      {
+        "id": 50056,
+        "type": "Standard"
+      },
+      {
+        "id": 50057,
+        "type": "Standard"
+      },
+      {
+        "id": 50058,
+        "type": "Standard"
+      },
+      {
+        "id": 50059,
+        "type": "Standard"
+      },
+      {
+        "id": 50063,
+        "type": "Standard"
+      },
+      {
+        "id": 50064,
+        "type": "Standard"
+      },
+      {
+        "id": 50454,
+        "type": "Standard"
+      },
+      {
+        "id": 50613,
+        "type": "Standard"
+      },
+      {
+        "id": 50678,
+        "type": "Standard"
+      },
+      {
+        "id": 50769,
+        "type": "Standard"
+      },
+      {
+        "id": 50770,
+        "type": "Standard"
+      },
+      {
+        "id": 50771,
+        "type": "Standard"
+      },
+      {
+        "id": 50772,
+        "type": "Standard"
+      },
+      {
+        "id": 51136,
+        "type": "Standard"
+      },
+      {
+        "id": 51139,
+        "type": "Standard"
+      },
+      {
+        "id": 51141,
+        "type": "Standard"
+      },
+      {
+        "id": 51144,
+        "type": "Standard"
+      },
+      {
+        "id": 51147,
+        "type": "Standard"
+      },
+      {
+        "id": 51278,
+        "type": "Standard"
+      },
+      {
+        "id": 51280,
+        "type": "Standard"
+      },
+      {
+        "id": 51281,
+        "type": "Standard"
+      },
+      {
+        "id": 51284,
+        "type": "Standard"
+      },
+      {
+        "id": 51289,
+        "type": "Standard"
+      },
+      {
+        "id": 51348,
+        "type": "Standard"
+      },
+      {
+        "id": 51376,
+        "type": "Standard"
+      },
+      {
+        "id": 51587,
+        "type": "Standard"
+      },
+      {
+        "id": 51621,
+        "type": "Standard"
+      },
+      {
+        "id": 52181,
+        "type": "Standard"
+      },
+      {
+        "id": 52528,
+        "type": "Standard"
+      },
+      {
+        "id": 52550,
+        "type": "Standard"
+      },
+      {
+        "id": 52620,
+        "type": "Standard"
+      },
+      {
+        "id": 52624,
+        "type": "Standard"
+      },
+      {
+        "id": 52625,
+        "type": "Standard"
+      },
+      {
+        "id": 52674,
+        "type": "Standard"
+      },
+      {
+        "id": 52687,
+        "type": "Standard"
+      },
+      {
+        "id": 52703,
+        "type": "Standard"
+      }
+    ],
+    "looks": [
+      {
+        "url": "https://api.asos.com/product/catalogue/v4/productlooks?lookIds=212322462&store=COM",
+        "type": "stylingLook",
+        "id": 212322462
+      },
+      {
+        "url": "https://api.asos.com/product/catalogue/v4/productlooks?lookIds=212322459&store=COM",
+        "type": "stylingLook",
+        "id": 212322459
+      },
+      {
+        "url": "https://api.asos.com/product/catalogue/v4/productlooks?lookIds=212322458&store=COM",
+        "type": "stylingLook",
+        "id": 212322458
+      },
+      {
+        "url": "https://api.asos.com/product/catalogue/v4/productlooks?lookIds=212322186&store=COM",
+        "type": "stylingLook",
+        "id": 212322186
+      },
+      {
+        "url": "https://api.asos.com/product/catalogue/v4/productlooks?lookIds=212322178&store=COM",
+        "type": "stylingLook",
+        "id": 212322178
+      },
+      {
+        "url": "https://api.asos.com/product/catalogue/v4/productlooks?lookIds=212322171&store=COM",
+        "type": "stylingLook",
+        "id": 212322171
+      },
+      {
+        "url": "https://api.asos.com/product/catalogue/v4/productlooks?lookIds=212321785&store=COM",
+        "type": "stylingLook",
+        "id": 212321785
+      },
+      {
+        "url": "https://api.asos.com/product/catalogue/v4/productlooks?lookIds=212321784&store=COM",
+        "type": "stylingLook",
+        "id": 212321784
+      },
+      {
+        "url": "https://api.asos.com/product/catalogue/v4/productlooks?lookIds=212320908&store=COM",
+        "type": "stylingLook",
+        "id": 212320908
+      },
+      {
+        "url": "https://api.asos.com/product/catalogue/v4/productlooks?lookIds=212320909&store=COM",
+        "type": "stylingLook",
+        "id": 212320909
+      }
+    ],
+    "showUpSell": true,
+    "showCmaTitle": false,
+    "earlyAccess": null,
+    "countryOfManufacture": "IN",
+    "fitType": null,
+    "sellingFast": true,
+    "paymentPromotions": {
+      "clearpay": {
+        "gb": {
+          "gbp": {
+            "minimumTransactionAmount": 1,
+            "maximumTransactionAmount": 800
+          }
+        }
+      },
+      "payPalPayIn3": {
+        "gb": {
+          "gbp": {
+            "minimumTransactionAmount": 20,
+            "maximumTransactionAmount": 3000
+          }
+        }
+      }
+    },
+    "hasPaymentPromotionAvailable": true,
+    "sizeVerdict": null,
+    "facetGroup": {
+      "facetGroupId": 206400871,
+      "facetGroupName": "MW AF1",
+      "facetGroupProfileId": "1",
+      "facetGroupProfileDescription": "Grouping by Colour - excluding Face & Body",
+      "facets": [
+        {
+          "type": "SupplierColour",
+          "products": [
+            {
+              "productId": 202329454,
+              "brandName": "Nike",
+              "name": "Nike Air Force 1 '07 trainers in triple black ",
+              "description": "Black",
+              "imageUrl": "images.asos-media.com/products/nike-air-force-1-07-trainers-in-triple-black/202329454-1-black",
+              "isSelected": false,
+              "isInStock": true,
+              "flatlayImages": [
+                {
+                  "url": "images.asos-media.com/products/nike-air-force-1-07-trainers-in-triple-black/202329454-1-3pflatlay",
+                  "type": "Standard1",
+                  "sequence": 1,
+                  "colourWayId": 202329456,
+                  "colour": "Black",
+                  "isPrimary": true,
+                  "aiAssetType": null,
+                  "tags": null
+                }
+              ]
+            },
+            {
+              "productId": 202389207,
+              "brandName": "Nike",
+              "name": "Nike Air Force 1 '07 trainers in triple white ",
+              "description": "TRIPLE WHITE",
+              "imageUrl": "images.asos-media.com/products/nike-air-force-1-07-trainers-in-triple-white/202389207-1-triplewhite",
+              "isSelected": true,
+              "isInStock": true,
+              "flatlayImages": [
+                {
+                  "url": "images.asos-media.com/products/nike-air-force-1-07-trainers-in-triple-white/202389207-1-3pflatlay",
+                  "type": "Standard1",
+                  "sequence": 1,
+                  "colourWayId": 202389212,
+                  "colour": "TRIPLE WHITE",
+                  "isPrimary": true,
+                  "aiAssetType": null,
+                  "tags": null
+                }
+              ]
+            },
+            {
+              "productId": 203496100,
+              "brandName": "Nike",
+              "name": "Nike Air Force 1 '07 trainers in white and black ",
+              "description": "White/black",
+              "imageUrl": "images.asos-media.com/products/nike-air-force-1-07-trainers-in-white-and-black/203496100-1-whiteblack",
+              "isSelected": false,
+              "isInStock": true,
+              "flatlayImages": [
+                {
+                  "url": "images.asos-media.com/products/nike-air-force-1-07-trainers-in-white-and-black/203496100-1-3pflatlay",
+                  "type": "Standard1",
+                  "sequence": 1,
+                  "colourWayId": 203496101,
+                  "colour": "White/black",
+                  "isPrimary": true,
+                  "aiAssetType": null,
+                  "tags": null
+                }
+              ]
+            },
+            {
+              "productId": 209194292,
+              "brandName": "Nike",
+              "name": "Nike Air Force 1 trainers in dark grey and off white",
+              "description": "GREY",
+              "imageUrl": "images.asos-media.com/products/nike-air-force-1-trainers-in-dark-grey-and-off-white/209194292-1-grey",
+              "isSelected": false,
+              "isInStock": true,
+              "flatlayImages": [
+                {
+                  "url": "images.asos-media.com/products/nike-air-force-1-trainers-in-dark-grey-and-off-white/209194292-1-3pflatlay",
+                  "type": "Standard1",
+                  "sequence": 1,
+                  "colourWayId": 209194295,
+                  "colour": "GREY",
+                  "isPrimary": true,
+                  "aiAssetType": null,
+                  "tags": null
+                }
+              ]
+            },
+            {
+              "productId": 209194513,
+              "brandName": "Nike",
+              "name": "Nike Air Force 1 '07 trainers in white and beige",
+              "description": "WHITE",
+              "imageUrl": "images.asos-media.com/products/nike-air-force-1-07-trainers-in-white-and-beige/209194513-1-white",
+              "isSelected": false,
+              "isInStock": true,
+              "flatlayImages": [
+                {
+                  "url": "images.asos-media.com/products/nike-air-force-1-07-trainers-in-white-and-beige/209194513-1-3pflatlay",
+                  "type": "Standard1",
+                  "sequence": 1,
+                  "colourWayId": 209194514,
+                  "colour": "WHITE",
+                  "isPrimary": true,
+                  "aiAssetType": null,
+                  "tags": null
+                }
+              ]
+            },
+            {
+              "productId": 210222579,
+              "brandName": "Nike",
+              "name": "Nike Air Force 1 07' trainers in cream",
+              "description": "CREAM",
+              "imageUrl": "images.asos-media.com/products/nike-air-force-1-07-trainers-in-cream/210222579-1-cream",
+              "isSelected": false,
+              "isInStock": true,
+              "flatlayImages": []
+            },
+            {
+              "productId": 210222578,
+              "brandName": "Nike",
+              "name": "Nike Air Force 1 07' Tech trainers in white and light beige",
+              "description": "WHITE",
+              "imageUrl": "images.asos-media.com/products/nike-air-force-1-07-tech-trainers-in-white-and-light-beige/210222578-1-white",
+              "isSelected": false,
+              "isInStock": true,
+              "flatlayImages": [
+                {
+                  "url": "images.asos-media.com/products/nike-air-force-1-07-tech-trainers-in-white-and-light-beige/210222578-1-3pflatlay",
+                  "type": "Standard1",
+                  "sequence": 1,
+                  "colourWayId": 210222582,
+                  "colour": "WHITE",
+                  "isPrimary": true,
+                  "aiAssetType": null,
+                  "tags": null
+                }
+              ]
+            },
+            {
+              "productId": 210533524,
+              "brandName": "Nike",
+              "name": "Nike Air Force 1 '07 LV8 trainers in white and black",
+              "description": "WHITE",
+              "imageUrl": "images.asos-media.com/products/nike-air-force-1-07-lv8-trainers-in-white-and-black/210533524-1-white",
+              "isSelected": false,
+              "isInStock": true,
+              "flatlayImages": [
+                {
+                  "url": "images.asos-media.com/products/nike-air-force-1-07-lv8-trainers-in-white-and-black/210533524-1-3pflatlay",
+                  "type": "Standard1",
+                  "sequence": 1,
+                  "colourWayId": 210533525,
+                  "colour": "WHITE",
+                  "isPrimary": true,
+                  "aiAssetType": null,
+                  "tags": null
+                }
+              ]
+            },
+            {
+              "productId": 210767879,
+              "brandName": "Nike",
+              "name": "Nike Air Force 1 '07 trainers in brown",
+              "description": "BROWN",
+              "imageUrl": "images.asos-media.com/products/nike-air-force-1-07-trainers-in-brown/210767879-1-brown",
+              "isSelected": false,
+              "isInStock": true,
+              "flatlayImages": [
+                {
+                  "url": "images.asos-media.com/products/nike-air-force-1-07-trainers-in-brown/210767879-1-3pflatlay",
+                  "type": "Standard1",
+                  "sequence": 1,
+                  "colourWayId": 210767880,
+                  "colour": "BROWN",
+                  "isPrimary": true,
+                  "aiAssetType": null,
+                  "tags": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "saveCount": {
+      "canShowSaveCount": false
+    },
+    "hasVariantsWithIngredients": false
+  }
+}

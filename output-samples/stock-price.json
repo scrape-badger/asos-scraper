@@ -1,0 +1,3782 @@
+{
+  "market": "uk",
+  "products": [
+    {
+      "productId": 202389207,
+      "productPrice": {
+        "current": {
+          "value": 109.99,
+          "text": "£109.99",
+          "versionId": "REGP0000020002000000035521228",
+          "conversionId": "0"
+        },
+        "previous": {
+          "value": 109.99,
+          "text": "£109.99",
+          "versionId": "REGP0000020002000000035521228",
+          "conversionId": "0"
+        },
+        "rrp": {
+          "value": null,
+          "text": null,
+          "versionId": "REGP0000020002000000035521228",
+          "conversionId": "0"
+        },
+        "currency": "GBP",
+        "isMarkedDown": false,
+        "isOutletPrice": false,
+        "discountPercentage": 0.0,
+        "xrp": {
+          "value": 109.99,
+          "text": "£109.99",
+          "versionId": "REGP0000020002000000035521228",
+          "conversionId": "0"
+        },
+        "startDateTime": "2026-12-01T08:00:59Z",
+        "previousEndDate": null,
+        "lowestPriceInLast30DaysValue": null,
+        "lowestPriceInLast30DaysText": null,
+        "lowestPriceInLast30DaysEndDate": null,
+        "lowestPriceInLast30DaysPercentage": null,
+        "context": null,
+        "additionalContexts": [],
+        "start_utc": 1796112059.0,
+        "start_at": "2026-12-01T08:00:59Z"
+      },
+      "isInStock": true,
+      "variants": [
+        {
+          "variantId": null,
+          "id": 202389213,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-06T11:12:21.946Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1793963541.946,
+          "stockLastUpdated_at": "2026-11-06T11:12:21.946000Z"
+        },
+        {
+          "variantId": null,
+          "id": 202389216,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-10-12T19:53:45.325Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1791834825.325,
+          "stockLastUpdated_at": "2026-10-12T19:53:45.325000Z"
+        },
+        {
+          "variantId": null,
+          "id": 202389218,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-08-06T14:44:11.958Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1786027451.958,
+          "stockLastUpdated_at": "2026-08-06T14:44:11.958000Z"
+        },
+        {
+          "variantId": null,
+          "id": 202389219,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-18T15:39:27.669Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1795016367.669,
+          "stockLastUpdated_at": "2026-11-18T15:39:27.669000Z"
+        },
+        {
+          "variantId": null,
+          "id": 202389220,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-08-06T14:42:15.763Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1786027335.763,
+          "stockLastUpdated_at": "2026-08-06T14:42:15.763000Z"
+        },
+        {
+          "variantId": null,
+          "id": 202389227,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-07T00:41:35.174Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1794012095.174,
+          "stockLastUpdated_at": "2026-11-07T00:41:35.174000Z"
+        },
+        {
+          "variantId": null,
+          "id": 202618554,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-10-21T09:13:46.443Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1792574026.443,
+          "stockLastUpdated_at": "2026-10-21T09:13:46.443000Z"
+        },
+        {
+          "variantId": null,
+          "id": 203101652,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-30T16:15:46.212Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796055346.212,
+          "stockLastUpdated_at": "2026-11-30T16:15:46.212000Z"
+        },
+        {
+          "variantId": null,
+          "id": 203188552,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-08-06T14:32:08.785Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1786026728.785,
+          "stockLastUpdated_at": "2026-08-06T14:32:08.785000Z"
+        },
+        {
+          "variantId": null,
+          "id": 203188553,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-28T20:33:22.548Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1795898002.548,
+          "stockLastUpdated_at": "2026-11-28T20:33:22.548000Z"
+        },
+        {
+          "variantId": null,
+          "id": 203415765,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-12T06:57:22.583Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1794466642.583,
+          "stockLastUpdated_at": "2026-11-12T06:57:22.583000Z"
+        },
+        {
+          "variantId": null,
+          "id": 203415766,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-22T22:43:30.477Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1795387410.477,
+          "stockLastUpdated_at": "2026-11-22T22:43:30.477000Z"
+        },
+        {
+          "variantId": null,
+          "id": 203415767,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-10-21T21:42:57.985Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1792618977.985,
+          "stockLastUpdated_at": "2026-10-21T21:42:57.985000Z"
+        },
+        {
+          "variantId": null,
+          "id": 203415768,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-28T19:52:10.433Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1795895530.433,
+          "stockLastUpdated_at": "2026-11-28T19:52:10.433000Z"
+        },
+        {
+          "variantId": null,
+          "id": 203553289,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-12-01T01:57:41.485Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796090261.485,
+          "stockLastUpdated_at": "2026-12-01T01:57:41.485000Z"
+        },
+        {
+          "variantId": null,
+          "id": 203807150,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-18T15:39:28.508Z",
+          "warehouse": "FC04",
+          "source": {
+            "id": "ASOSEU",
+            "description": "ASOS EU"
+          },
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1795016368.508,
+          "stockLastUpdated_at": "2026-11-18T15:39:28.508000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207754270,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000035521228",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-08-06T14:39:39.348Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1786027179.348,
+          "stockLastUpdated_at": "2026-08-06T14:39:39.348000Z"
+        }
+      ],
+      "hasMultipleColoursInStock": false,
+      "hasMultiplePricesInStock": false,
+      "isRestockingSoon": false,
+      "restockingLeadTime": 14
+    },
+    {
+      "productId": 207050600,
+      "productPrice": {
+        "current": {
+          "value": 109.99,
+          "text": "£109.99",
+          "versionId": "REGP0000020002000000037641572",
+          "conversionId": "0"
+        },
+        "previous": {
+          "value": 109.99,
+          "text": "£109.99",
+          "versionId": "REGP0000020002000000037641572",
+          "conversionId": "0"
+        },
+        "rrp": {
+          "value": null,
+          "text": null,
+          "versionId": "REGP0000020002000000037641572",
+          "conversionId": "0"
+        },
+        "currency": "GBP",
+        "isMarkedDown": false,
+        "isOutletPrice": false,
+        "discountPercentage": 0.0,
+        "xrp": {
+          "value": 109.99,
+          "text": "£109.99",
+          "versionId": "REGP0000020002000000037641572",
+          "conversionId": "0"
+        },
+        "startDateTime": "2026-12-01T08:00:59Z",
+        "previousEndDate": null,
+        "lowestPriceInLast30DaysValue": null,
+        "lowestPriceInLast30DaysText": null,
+        "lowestPriceInLast30DaysEndDate": null,
+        "lowestPriceInLast30DaysPercentage": null,
+        "context": null,
+        "additionalContexts": [],
+        "start_utc": 1796112059.0,
+        "start_at": "2026-12-01T08:00:59Z"
+      },
+      "isInStock": true,
+      "variants": [
+        {
+          "variantId": null,
+          "id": 207050634,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": false,
+          "isLowInStock": false,
+          "isRestockingSoon": true,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-12-01T06:39:47.027Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796107187.027,
+          "stockLastUpdated_at": "2026-12-01T06:39:47.027000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207050635,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-12-01T20:54:32.458Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796158472.458,
+          "stockLastUpdated_at": "2026-12-01T20:54:32.458000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207050636,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-12-01T00:53:58.165Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796086438.165,
+          "stockLastUpdated_at": "2026-12-01T00:53:58.165000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207050637,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": false,
+          "isLowInStock": false,
+          "isRestockingSoon": true,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "DTC0000000NIKGB01372933351792450319",
+              "conversionId": null
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "DTC0000000NIKGB01372933351792450319",
+              "conversionId": null
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "DTC0000000NIKGB01372933351792450319",
+              "conversionId": null
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "DTC0000000NIKGB01372933351792450319",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-10-19T22:51:18Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1792450278.0,
+            "start_at": "2026-10-19T22:51:18Z"
+          },
+          "stockLastUpdatedDate": "2026-11-17T09:28:07.495Z",
+          "warehouse": "V501",
+          "source": {
+            "id": "NIK",
+            "description": "NIKE Retail B.V."
+          },
+          "seller": {
+            "id": "NIK",
+            "description": "NIKE Retail B.V."
+          },
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1794907687.495,
+          "stockLastUpdated_at": "2026-11-17T09:28:07.495000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207050638,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": false,
+          "isLowInStock": false,
+          "isRestockingSoon": true,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-12-01T00:56:22.814Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796086582.814,
+          "stockLastUpdated_at": "2026-12-01T00:56:22.814000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207050639,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": false,
+          "isLowInStock": false,
+          "isRestockingSoon": true,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-27T16:42:35.652Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1795797755.652,
+          "stockLastUpdated_at": "2026-11-27T16:42:35.652000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207050640,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-28T10:20:54.574Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1795861254.574,
+          "stockLastUpdated_at": "2026-11-28T10:20:54.574000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207050641,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-12-01T03:50:55.11Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796097055.11,
+          "stockLastUpdated_at": "2026-12-01T03:50:55.110000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207050642,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": false,
+          "isLowInStock": false,
+          "isRestockingSoon": true,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-30T23:00:13.069Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796079613.069,
+          "stockLastUpdated_at": "2026-11-30T23:00:13.069000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207050643,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-12-01T20:29:56.504Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796156996.504,
+          "stockLastUpdated_at": "2026-12-01T20:29:56.504000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207050644,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": false,
+          "isLowInStock": false,
+          "isRestockingSoon": true,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-30T17:40:19.411Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796060419.411,
+          "stockLastUpdated_at": "2026-11-30T17:40:19.411000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207050645,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-17T09:29:07.832Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1794907747.832,
+          "stockLastUpdated_at": "2026-11-17T09:29:07.832000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207050646,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-12-01T04:17:07.637Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796098627.637,
+          "stockLastUpdated_at": "2026-12-01T04:17:07.637000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207050647,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-12-01T03:53:59.877Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796097239.877,
+          "stockLastUpdated_at": "2026-12-01T03:53:59.877000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207050649,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-12-01T03:45:46.321Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796096746.321,
+          "stockLastUpdated_at": "2026-12-01T03:45:46.321000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207497894,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-28T00:12:19.694Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1795824739.694,
+          "stockLastUpdated_at": "2026-11-28T00:12:19.694000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207497895,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-17T09:27:27.18Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1794907647.18,
+          "stockLastUpdated_at": "2026-11-17T09:27:27.180000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207497896,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-08-06T14:26:41.883Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1786026401.883,
+          "stockLastUpdated_at": "2026-08-06T14:26:41.883000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207497897,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-08-06T14:14:30.741Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1786025670.741,
+          "stockLastUpdated_at": "2026-08-06T14:14:30.741000Z"
+        },
+        {
+          "variantId": null,
+          "id": 207497898,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-29T19:04:23.594Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1795979063.594,
+          "stockLastUpdated_at": "2026-11-29T19:04:23.594000Z"
+        },
+        {
+          "variantId": null,
+          "id": 209194171,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": false,
+          "isLowInStock": false,
+          "isRestockingSoon": true,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "REGP0000020002000000037641572",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-30T15:01:23.518Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796050883.518,
+          "stockLastUpdated_at": "2026-11-30T15:01:23.518000Z"
+        },
+        {
+          "variantId": null,
+          "id": 209252739,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": false,
+          "isLowInStock": false,
+          "isRestockingSoon": true,
+          "price": {
+            "current": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "DTC0000000NIKGB01501758091792451331",
+              "conversionId": null
+            },
+            "previous": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "DTC0000000NIKGB01501758091792451331",
+              "conversionId": null
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "DTC0000000NIKGB01501758091792451331",
+              "conversionId": null
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 109.99,
+              "text": "£109.99",
+              "versionId": "DTC0000000NIKGB01501758091792451331",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-10-19T23:08:46Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1792451326.0,
+            "start_at": "2026-10-19T23:08:46Z"
+          },
+          "stockLastUpdatedDate": "2026-11-17T09:27:38.779Z",
+          "warehouse": "V501",
+          "source": {
+            "id": "NIK",
+            "description": "NIKE Retail B.V."
+          },
+          "seller": {
+            "id": "NIK",
+            "description": "NIKE Retail B.V."
+          },
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1794907658.779,
+          "stockLastUpdated_at": "2026-11-17T09:27:38.779000Z"
+        }
+      ],
+      "hasMultipleColoursInStock": false,
+      "hasMultiplePricesInStock": false,
+      "isRestockingSoon": false,
+      "restockingLeadTime": 14
+    },
+    {
+      "productId": 208072065,
+      "productPrice": {
+        "current": {
+          "value": 119.99,
+          "text": "£119.99",
+          "versionId": "REGP0000020002000000000000000",
+          "conversionId": "0"
+        },
+        "previous": {
+          "value": 119.99,
+          "text": "£119.99",
+          "versionId": "REGP0000020002000000000000000",
+          "conversionId": "0"
+        },
+        "rrp": {
+          "value": null,
+          "text": null,
+          "versionId": "REGP0000020002000000000000000",
+          "conversionId": "0"
+        },
+        "currency": "GBP",
+        "isMarkedDown": false,
+        "isOutletPrice": false,
+        "discountPercentage": 0.0,
+        "xrp": {
+          "value": 119.99,
+          "text": "£119.99",
+          "versionId": "REGP0000020002000000000000000",
+          "conversionId": "0"
+        },
+        "startDateTime": "2026-12-01T08:00:59Z",
+        "previousEndDate": null,
+        "lowestPriceInLast30DaysValue": null,
+        "lowestPriceInLast30DaysText": null,
+        "lowestPriceInLast30DaysEndDate": null,
+        "lowestPriceInLast30DaysPercentage": null,
+        "context": null,
+        "additionalContexts": [],
+        "start_utc": 1796112059.0,
+        "start_at": "2026-12-01T08:00:59Z"
+      },
+      "isInStock": true,
+      "variants": [
+        {
+          "variantId": null,
+          "id": 208072075,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-10-20T16:04:37.421Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1792512277.421,
+          "stockLastUpdated_at": "2026-10-20T16:04:37.421000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072077,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-30T00:57:40.315Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796000260.315,
+          "stockLastUpdated_at": "2026-11-30T00:57:40.315000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072080,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-30T00:57:40.355Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796000260.355,
+          "stockLastUpdated_at": "2026-11-30T00:57:40.355000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072084,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-10-20T16:20:50.078Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1792513250.078,
+          "stockLastUpdated_at": "2026-10-20T16:20:50.078000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072086,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "DTC0000000NIKGB01423947981795677709",
+              "conversionId": null
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "DTC0000000NIKGB01423947981795677709",
+              "conversionId": null
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "DTC0000000NIKGB01423947981795677709",
+              "conversionId": null
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "DTC0000000NIKGB01423947981795677709",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-11-26T07:21:44Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1795677704.0,
+            "start_at": "2026-11-26T07:21:44Z"
+          },
+          "stockLastUpdatedDate": "2026-11-30T19:14:34.574Z",
+          "warehouse": "V501",
+          "source": {
+            "id": "NIK",
+            "description": "NIKE Retail B.V."
+          },
+          "seller": {
+            "id": "NIK",
+            "description": "NIKE Retail B.V."
+          },
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796066074.574,
+          "stockLastUpdated_at": "2026-11-30T19:14:34.574000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072090,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-12-01T09:01:47.329Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796115707.329,
+          "stockLastUpdated_at": "2026-12-01T09:01:47.329000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072094,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-30T00:57:36.941Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796000256.941,
+          "stockLastUpdated_at": "2026-11-30T00:57:36.941000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072098,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-12-01T18:56:43.301Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796151403.301,
+          "stockLastUpdated_at": "2026-12-01T18:56:43.301000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072102,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-08T23:41:44.086Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1794181304.086,
+          "stockLastUpdated_at": "2026-11-08T23:41:44.086000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072107,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-30T00:57:17.574Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796000237.574,
+          "stockLastUpdated_at": "2026-11-30T00:57:17.574000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072111,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-10-20T16:20:34.653Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1792513234.653,
+          "stockLastUpdated_at": "2026-10-20T16:20:34.653000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072116,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-08-06T14:11:50.538Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1786025510.538,
+          "stockLastUpdated_at": "2026-08-06T14:11:50.538000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072122,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "DTC0000000NIKGB01423947951795677709",
+              "conversionId": null
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "DTC0000000NIKGB01423947951795677709",
+              "conversionId": null
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "DTC0000000NIKGB01423947951795677709",
+              "conversionId": null
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "DTC0000000NIKGB01423947951795677709",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-11-26T07:21:47Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1795677707.0,
+            "start_at": "2026-11-26T07:21:47Z"
+          },
+          "stockLastUpdatedDate": "2026-11-30T18:12:24.025Z",
+          "warehouse": "V501",
+          "source": {
+            "id": "NIK",
+            "description": "NIKE Retail B.V."
+          },
+          "seller": {
+            "id": "NIK",
+            "description": "NIKE Retail B.V."
+          },
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796062344.025,
+          "stockLastUpdated_at": "2026-11-30T18:12:24.025000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072127,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-10-19T17:31:01.119Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1792431061.119,
+          "stockLastUpdated_at": "2026-10-19T17:31:01.119000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072132,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-12-01T06:41:45.978Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796107305.978,
+          "stockLastUpdated_at": "2026-12-01T06:41:45.978000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072137,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-09-09T03:35:25.241Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1788924925.241,
+          "stockLastUpdated_at": "2026-09-09T03:35:25.241000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072140,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": true,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-12-01T20:17:13.083Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796156233.083,
+          "stockLastUpdated_at": "2026-12-01T20:17:13.083000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072144,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-30T20:12:30.047Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796069550.047,
+          "stockLastUpdated_at": "2026-11-30T20:12:30.047000Z"
+        },
+        {
+          "variantId": null,
+          "id": 208072148,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-29T01:27:05.615Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1795915625.615,
+          "stockLastUpdated_at": "2026-11-29T01:27:05.615000Z"
+        },
+        {
+          "variantId": null,
+          "id": 209202712,
+          "size": null,
+          "brandSize": null,
+          "sizeId": null,
+          "colour": null,
+          "colourWayId": null,
+          "sku": null,
+          "isAvailable": null,
+          "isInStock": true,
+          "isLowInStock": false,
+          "isRestockingSoon": false,
+          "price": {
+            "current": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "previous": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "rrp": {
+              "value": null,
+              "text": null,
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "currency": "GBP",
+            "isMarkedDown": false,
+            "isOutletPrice": false,
+            "discountPercentage": 0.0,
+            "xrp": {
+              "value": 119.99,
+              "text": "£119.99",
+              "versionId": "REGP0000020002000000000000000",
+              "conversionId": "0"
+            },
+            "startDateTime": "2026-12-01T08:00:59Z",
+            "previousEndDate": null,
+            "lowestPriceInLast30DaysValue": null,
+            "lowestPriceInLast30DaysText": null,
+            "lowestPriceInLast30DaysEndDate": null,
+            "lowestPriceInLast30DaysPercentage": null,
+            "context": null,
+            "additionalContexts": [],
+            "start_utc": 1796112059.0,
+            "start_at": "2026-12-01T08:00:59Z"
+          },
+          "stockLastUpdatedDate": "2026-11-30T00:57:37.001Z",
+          "warehouse": null,
+          "source": null,
+          "seller": null,
+          "showShippedByMessage": true,
+          "stockLastUpdated_utc": 1796000257.001,
+          "stockLastUpdated_at": "2026-11-30T00:57:37.001000Z"
+        }
+      ],
+      "hasMultipleColoursInStock": false,
+      "hasMultiplePricesInStock": false,
+      "isRestockingSoon": false,
+      "restockingLeadTime": 14
+    }
+  ],
+  "missing_product_ids": []
+}
