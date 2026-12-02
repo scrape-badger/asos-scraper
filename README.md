@@ -390,7 +390,7 @@ A real response from `GET /v1/asos/search`, trimmed to the first items of each l
 ```json
 {
   "searchTerm": "nike trainers",
-  "total_results": 658,
+  "total_results": 659,
   "products": [
     {
       "id": 207050600,

@@ -1249,13 +1249,13 @@
             "start_utc": 1796112059.0,
             "start_at": "2026-12-01T08:00:59Z"
           },
-          "stockLastUpdatedDate": "2026-12-01T20:54:32.458Z",
+          "stockLastUpdatedDate": "2026-12-01T23:59:18.088Z",
           "warehouse": null,
           "source": null,
           "seller": null,
           "showShippedByMessage": true,
-          "stockLastUpdated_utc": 1796158472.458,
-          "stockLastUpdated_at": "2026-12-01T20:54:32.458000Z"
+          "stockLastUpdated_utc": 1796169558.088,
+          "stockLastUpdated_at": "2026-12-01T23:59:18.088000Z"
         },
         {
           "variantId": null,

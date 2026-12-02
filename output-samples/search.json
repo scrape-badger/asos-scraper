@@ -2,7 +2,7 @@
   "market": "uk",
   "searchTerm": "nike trainers",
   "categoryName": null,
-  "total_results": 658,
+  "total_results": 659,
   "offset": 0,
   "limit": 12,
   "next_offset": 12,
@@ -1376,13 +1376,13 @@
       "name": "Sale/New Season",
       "facetValues": [
         {
-          "count": 390,
+          "count": 393,
           "id": "new_season",
           "name": "New Season",
           "isSelected": false
         },
         {
-          "count": 268,
+          "count": 266,
           "id": "sale",
           "name": "Sale",
           "isSelected": false
@@ -1415,7 +1415,7 @@
           "isSelected": false
         },
         {
-          "count": 66,
+          "count": 65,
           "id": "5",
           "name": "Last 28 Days",
           "isSelected": false
@@ -1430,7 +1430,7 @@
       "name": "Gender",
       "facetValues": [
         {
-          "count": 302,
+          "count": 304,
           "id": "1001",
           "name": "Men",
           "isSelected": false
@@ -1442,7 +1442,7 @@
           "isSelected": false
         },
         {
-          "count": 15,
+          "count": 16,
           "id": "2001",
           "name": "Unisex",
           "isSelected": false
@@ -1457,7 +1457,7 @@
       "name": "Category",
       "facetValues": [
         {
-          "count": 654,
+          "count": 655,
           "id": "61388",
           "name": "Footwear",
           "isSelected": false
@@ -1478,7 +1478,7 @@
       "name": "Product Type",
       "facetValues": [
         {
-          "count": 651,
+          "count": 652,
           "id": "8606",
           "name": "Trainers",
           "isSelected": false
@@ -1556,7 +1556,7 @@
       "name": "Trainer Style",
       "facetValues": [
         {
-          "count": 338,
+          "count": 339,
           "id": "11036",
           "name": "Nike Other",
           "isSelected": false
@@ -1709,7 +1709,7 @@
           "isSelected": false
         },
         {
-          "count": 388,
+          "count": 389,
           "id": "2986",
           "name": "Nike",
           "isSelected": false
@@ -1736,19 +1736,19 @@
       "name": "Colour",
       "facetValues": [
         {
-          "count": 178,
+          "count": 179,
           "id": "5",
           "name": "White",
           "isSelected": false
         },
         {
-          "count": 141,
+          "count": 140,
           "id": "4",
           "name": "Black",
           "isSelected": false
         },
         {
-          "count": 99,
+          "count": 100,
           "id": "16",
           "name": "Grey",
           "isSelected": false
@@ -1877,109 +1877,109 @@
           "isSelected": false
         },
         {
-          "count": 210,
+          "count": 211,
           "id": "115",
           "name": "UK 4",
           "isSelected": false
         },
         {
-          "count": 227,
+          "count": 226,
           "id": "5956",
           "name": "UK 4.5",
           "isSelected": false
         },
         {
-          "count": 187,
+          "count": 188,
           "id": "3256",
           "name": "UK 5",
           "isSelected": false
         },
         {
-          "count": 343,
+          "count": 346,
           "id": "5957",
           "name": "UK 5.5",
           "isSelected": false
         },
         {
-          "count": 395,
+          "count": 397,
           "id": "116",
           "name": "UK 6",
           "isSelected": false
         },
         {
-          "count": 358,
+          "count": 363,
           "id": "6398",
           "name": "UK 6.5",
           "isSelected": false
         },
         {
-          "count": 308,
+          "count": 311,
           "id": "3257",
           "name": "UK 7",
           "isSelected": false
         },
         {
-          "count": 334,
+          "count": 338,
           "id": "5340",
           "name": "UK 7.5",
           "isSelected": false
         },
         {
-          "count": 319,
+          "count": 324,
           "id": "117",
           "name": "UK 8",
           "isSelected": false
         },
         {
-          "count": 327,
+          "count": 331,
           "id": "5341",
           "name": "UK 8.5",
           "isSelected": false
         },
         {
-          "count": 330,
+          "count": 331,
           "id": "3258",
           "name": "UK 9",
           "isSelected": false
         },
         {
-          "count": 215,
+          "count": 217,
           "id": "5342",
           "name": "UK 9.5",
           "isSelected": false
         },
         {
-          "count": 138,
+          "count": 141,
           "id": "110",
           "name": "UK 10",
           "isSelected": false
         },
         {
-          "count": 127,
+          "count": 130,
           "id": "5338",
           "name": "UK 10.5",
           "isSelected": false
         },
         {
-          "count": 139,
+          "count": 142,
           "id": "3254",
           "name": "UK 11",
           "isSelected": false
         },
         {
-          "count": 146,
+          "count": 147,
           "id": "6978",
           "name": "UK 11.5",
           "isSelected": false
         },
         {
-          "count": 143,
+          "count": 146,
           "id": "111",
           "name": "UK 12",
           "isSelected": false
         },
         {
-          "count": 131,
+          "count": 132,
           "id": "5339",
           "name": "UK 13",
           "isSelected": false
@@ -2018,7 +2018,7 @@
           "isSelected": false
         },
         {
-          "count": 50,
+          "count": 48,
           "id": "4",
           "name": "40% - 50%",
           "isSelected": false
@@ -2030,13 +2030,13 @@
           "isSelected": false
         },
         {
-          "count": 52,
+          "count": 51,
           "id": "2",
           "name": "20% - 30%",
           "isSelected": false
         },
         {
-          "count": 72,
+          "count": 73,
           "id": "1",
           "name": "Up to 20%",
           "isSelected": false
